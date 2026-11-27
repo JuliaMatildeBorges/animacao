@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Post bola de Natal · Babi Essência</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Montserrat:wght@400;600&family=Pinyon+Script&display=swap">
+<style>
+/* Post de feed 1080 x 1350. Bola de vidro com a Coleção Natal Encantado dentro, sobre cortina de veludo. */
+:root {
+  --vinho: #561A1E;
+  --creme: #F8EFE2;
+  --papel: #E6D8B7;
+  --kraft: #A68B6B;
+  --f-titulo: "Cormorant Garamond", Garamond, "Times New Roman", serif;
+  --f-texto: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --f-assinatura: "Pinyon Script", "Snell Roundhand", cursive;
+}
+html, body { margin: 0; background: #2a2a2a; }
+#post {
+  position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--creme); font-family: var(--f-texto);
+  background:
+    radial-gradient(46% 34% at 50% 37%, rgba(255, 196, 160, .20), transparent 72%),
+    linear-gradient(180deg, rgba(20, 3, 6, .35) 0%, rgba(20, 3, 6, 0) 25%, rgba(20, 3, 6, 0) 55%, rgba(20, 3, 6, .6) 100%),
+    repeating-linear-gradient(90deg, rgba(15, 2, 4, .34) 0, rgba(15, 2, 4, 0) 34px, rgba(255, 230, 220, .07) 62px, rgba(15, 2, 4, 0) 92px, rgba(15, 2, 4, .34) 131px),
+    repeating-linear-gradient(90deg, rgba(15, 2, 4, .2) 0, rgba(255, 230, 220, .05) 47px, rgba(15, 2, 4, .2) 89px),
+    #5E1B22;
+}
+.moldura { position: absolute; inset: 40px; border: 1.5px solid rgba(230, 216, 183, .3); }
+svg.cena { position: absolute; inset: 0; }
+#colecao { position: absolute; top: 846px; left: 0; right: 0; text-align: center; font: 400 120px/1 var(--f-assinatura); color: var(--papel); }
+#natal { position: absolute; top: 928px; left: 0; right: 0; text-align: center; font: 500 98px/1 var(--f-titulo); color: var(--creme); }
+#sub { position: absolute; top: 1052px; left: 0; right: 0; text-align: center; font: 400 29px/1.3 var(--f-texto); color: var(--creme); opacity: .92; }
+#cta {
+  position: absolute; top: 1112px; left: 50%; transform: translateX(-50%);
+  background: var(--kraft); color: var(--vinho); white-space: nowrap;
+  font: 600 21px/1 var(--f-texto); letter-spacing: .2em; text-transform: uppercase;
+  padding: 15px 28px 15px 44px; clip-path: polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 50%);
+}
+#cta::before { content: ""; position: absolute; left: 20px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: var(--vinho); opacity: .55; }
+#logo { position: absolute; top: 1200px; left: 50%; width: 176px; margin-left: -88px; }
+</style>
+</head>
+<body>
+<div id="post">
+  <div class="moldura"></div>
+  <svg class="cena" viewBox="0 0 1080 1350" aria-hidden="true">
+    <defs>
+      <clipPath id="interior"><circle cx="540" cy="500" r="301"/></clipPath>
+      <radialGradient id="vidro" cx="540" cy="500" r="305" gradientUnits="userSpaceOnUse">
+        <stop offset=".74" stop-color="#fff" stop-opacity="0"/>
+        <stop offset=".92" stop-color="#fff" stop-opacity=".16"/>
+        <stop offset="1" stop-color="#fff" stop-opacity=".45"/>
+      </radialGradient>
+      <radialGradient id="sombraInterna" cx="560" cy="470" r="330" gradientUnits="userSpaceOnUse">
+        <stop offset=".6" stop-color="#1a0306" stop-opacity="0"/>
+        <stop offset="1" stop-color="#1a0306" stop-opacity=".38"/>
+      </radialGradient>
+      <radialGradient id="aura" cx="540" cy="500" r="430" gradientUnits="userSpaceOnUse">
+        <stop offset=".6" stop-color="#ffcfa8" stop-opacity=".22"/>
+        <stop offset="1" stop-color="#ffcfa8" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="neveG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff"/>
+        <stop offset="1" stop-color="#e4e8ee"/>
+      </linearGradient>
+      <linearGradient id="reflexo" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+        <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#7d5f3f"/>
+        <stop offset=".22" stop-color="#e9dcbc"/>
+        <stop offset=".45" stop-color="#a98a5d"/>
+        <stop offset=".62" stop-color="#f4e9cf"/>
+        <stop offset="1" stop-color="#6f5236"/>
+      </linearGradient>
+      <linearGradient id="cetim" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#b9a47c"/>
+        <stop offset=".35" stop-color="#f3e8cf"/>
+        <stop offset=".6" stop-color="#e6d8b7"/>
+        <stop offset="1" stop-color="#a8916a"/>
+      </linearGradient>
+      <filter id="desfoque8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+      <filter id="desfoque2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+      <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#14020a" flood-opacity=".55"/></filter>
+      <symbol id="floco" viewBox="-10 -10 20 20"><g stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M0-9V9M-7.8-4.5 7.8 4.5M-7.8 4.5 7.8-4.5"/><path d="M-2.5-6.5 0-4 2.5-6.5M-2.5 6.5 0 4 2.5 6.5" fill="none"/></g></symbol>
+      <symbol id="estrela" viewBox="-10 -10 20 20"><path fill="#E6D8B7" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></symbol>
+    </defs>
+
+    <!-- neve caindo na cortina -->
+    <g id="neveFora" fill="#fff"></g>
+
+    <!-- fita de cetim e argola -->
+    <rect x="530" y="-10" width="20" height="160" rx="3" fill="url(#cetim)"/>
+    <rect x="530" y="-10" width="20" height="160" rx="3" fill="none" stroke="#7d6544" stroke-opacity=".35"/>
+
+    <!-- brilho atrás da bola -->
+    <circle cx="540" cy="500" r="430" fill="url(#aura)"/>
+
+    <g filter="url(#sombra)">
+      <!-- interior: a cena da coleção -->
+      <g clip-path="url(#interior)">
+        <rect x="230" y="190" width="620" height="620" fill="#e9c9a8"/>
+        <image href="../../img/natal/bola-natal-encantado.jpg" x="222" y="212" width="640" height="640" preserveAspectRatio="xMidYMid slice"/>
+        <!-- monte de neve no fundo da bola -->
+        <path d="M200 712 C 280 680, 340 702, 410 688 S 540 662, 610 684 S 760 674, 880 702 L 880 830 L 200 830 Z" fill="url(#neveG)"/>
+        <path d="M200 742 C 300 722, 380 736, 470 726 S 640 718, 880 740 L 880 830 L 200 830 Z" fill="#c9d1dc" opacity=".35" filter="url(#desfoque8)"/>
+        <path d="M200 712 C 280 680, 340 702, 410 688 S 540 662, 610 684 S 760 674, 880 702" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
+        <g id="brilhoNeve" fill="#b9c3cf"></g>
+        <circle cx="540" cy="500" r="305" fill="url(#sombraInterna)"/>
+        <g id="neveDentro" fill="#fff"></g>
+      </g>
+      <!-- vidro -->
+      <circle cx="540" cy="500" r="305" fill="url(#vidro)"/>
+      <circle cx="540" cy="500" r="305" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+      <circle cx="540" cy="500" r="303" fill="none" stroke="#2a0509" stroke-opacity=".25" stroke-width="2"/>
+    </g>
+    <!-- reflexos -->
+    <path d="M 270 600 A 285 285 0 0 1 430 236" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".32" filter="url(#desfoque8)"/>
+    <path d="M 300 520 A 276 276 0 0 1 380 300" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#desfoque2)"/>
+    <ellipse cx="752" cy="318" rx="9" ry="20" transform="rotate(40 752 318)" fill="#fff" opacity=".85" filter="url(#desfoque2)"/>
+    <circle cx="776" cy="350" r="4" fill="#fff" opacity=".8" filter="url(#desfoque2)"/>
+    <path d="M 812 420 A 290 290 0 0 1 790 668" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".28" filter="url(#desfoque2)"/>
+    <path d="M 640 782 A 290 290 0 0 0 760 700" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".22" filter="url(#desfoque2)"/>
+
+    <!-- tampa dourada -->
+    <circle cx="540" cy="150" r="15" fill="none" stroke="url(#metal)" stroke-width="6"/>
+    <rect x="494" y="164" width="92" height="46" rx="7" fill="url(#metal)"/>
+    <g stroke="#6f5236" stroke-opacity=".45" stroke-width="2">
+      <path d="M506 168v38M518 168v38M530 168v38M542 168v38M554 168v38M566 168v38M578 168v38"/>
+    </g>
+    <ellipse cx="540" cy="208" rx="50" ry="9" fill="url(#metal)"/>
+
+    <!-- brilhos -->
+    <use href="#estrela" x="836" y="236" width="40" height="40"/>
+    <use href="#estrela" x="872" y="292" width="18" height="18" opacity=".7"/>
+    <use href="#estrela" x="196" y="610" width="30" height="30" opacity=".85"/>
+    <use href="#estrela" x="164" y="566" width="14" height="14" opacity=".6"/>
+    <use href="#estrela" x="880" y="760" width="24" height="24" opacity=".75"/>
+  </svg>
+
+  <div id="colecao">Coleção</div>
+  <div id="natal">Natal Encantado</div>
+  <div id="sub">Velas feitas à mão para presentear e decorar</div>
+  <div id="cta">Encomende pelo direct</div>
+  <img id="logo" src="../../logo/logo-creme.svg" alt="babiessencia">
+</div>
+<script>
+// flocos de neve em posições fixas (semente determinística)
+let s = 5;
+const acaso = () => (s = (s * 16807) % 2147483647) / 2147483647;
+const NS = 'http://www.w3.org/2000/svg';
+const dentro = document.getElementById('neveDentro');
+for (let i = 0; i < 70; i++) {
+  const a = acaso() * Math.PI * 2, d = Math.sqrt(acaso()) * 290;
+  const c = document.createElementNS(NS, 'circle');
+  c.setAttribute('cx', (540 + Math.cos(a) * d).toFixed(1));
+  c.setAttribute('cy', (500 + Math.sin(a) * d).toFixed(1));
+  c.setAttribute('r', (1.2 + acaso() * 3.2).toFixed(1));
+  c.setAttribute('opacity', (.55 + acaso() * .4).toFixed(2));
+  dentro.appendChild(c);
+}
+for (let i = 0; i < 7; i++) {
+  const a = acaso() * Math.PI * 2, d = 60 + acaso() * 210, tam = 14 + acaso() * 12;
+  const u = document.createElementNS(NS, 'use');
+  u.setAttribute('href', '#floco');
+  u.setAttribute('x', (540 + Math.cos(a) * d - tam / 2).toFixed(1));
+  u.setAttribute('y', (470 + Math.sin(a) * d * .8 - tam / 2).toFixed(1));
+  u.setAttribute('width', tam.toFixed(1)); u.setAttribute('height', tam.toFixed(1));
+  u.setAttribute('opacity', (.7 + acaso() * .25).toFixed(2));
+  dentro.appendChild(u);
+}
+const textura = document.getElementById('brilhoNeve');
+for (let i = 0; i < 90; i++) {
+  const x = 250 + acaso() * 580, y = 700 + acaso() * 110;
+  const c = document.createElementNS(NS, 'circle');
+  c.setAttribute('cx', x.toFixed(1)); c.setAttribute('cy', y.toFixed(1));
+  c.setAttribute('r', (.6 + acaso() * 1.4).toFixed(1)); c.setAttribute('opacity', (.3 + acaso() * .5).toFixed(2));
+  textura.appendChild(c);
+}
+const fora = document.getElementById('neveFora');
+for (let i = 0; i < 46; i++) {
+  const x = 50 + acaso() * 980, y = 50 + acaso() * 800;
+  if (Math.hypot(x - 540, y - 500) < 330) continue;
+  const c = document.createElementNS(NS, 'circle');
+  c.setAttribute('cx', x.toFixed(1)); c.setAttribute('cy', y.toFixed(1));
+  c.setAttribute('r', (1.2 + acaso() * 2.6).toFixed(1));
+  c.setAttribute('opacity', (.25 + acaso() * .45).toFixed(2));
+  fora.appendChild(c);
+}
+</script>
+</body>
+</html>

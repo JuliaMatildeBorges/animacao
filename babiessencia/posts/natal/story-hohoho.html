@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Story HO HO HO · Babi Essência</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Montserrat:wght@500;600&family=Pinyon+Script&display=swap">
+<style>
+/* Story 1080 x 1920, 8,5 s. Cada "O" é um produto da Babi rolando para o lugar.
+   Texto e logo entre y = 250 e y = 1580. */
+:root {
+  --vinho: #561A1E;
+  --cobre: #A05C4A;
+  --creme: #F8EFE2;
+  --papel: #E6D8B7;
+  --kraft: #A68B6B;
+  --f-titulo: "Cormorant Garamond", Garamond, "Times New Roman", serif;
+  --f-texto: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --f-assinatura: "Pinyon Script", "Snell Roundhand", cursive;
+}
+html, body { margin: 0; background: #1d1d1d; }
+body.previa { display: grid; place-items: center; min-height: 100vh; }
+body.previa #post { transform: scale(var(--escala, .45)); transform-origin: center; }
+#post {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden; color: var(--creme); font-family: var(--f-texto);
+  background: radial-gradient(110% 75% at 50% 45%, #5E1C24 0%, #4A1419 50%, #330B10 100%);
+}
+#halo { position: absolute; inset: 0; background: radial-gradient(50% 36% at 50% 46%, rgba(193, 110, 74, .22), transparent 72%); }
+#neve { position: absolute; inset: 0; }
+.floco { position: absolute; left: 0; top: 0; border-radius: 50%; background: #fff; }
+.moldura { position: absolute; inset: 40px; border: 1.5px solid rgba(230, 216, 183, .3); }
+#logo { position: absolute; top: 262px; left: 50%; width: 190px; margin-left: -95px; }
+
+.linha { position: absolute; left: 0; right: 0; height: 330px; }
+.letra { position: absolute; top: 0; font: 500 330px/330px var(--f-titulo); color: var(--papel); }
+.H { left: 236px; }
+.ex { left: 760px; }
+.O { position: absolute; top: 37px; left: 478px; width: 268px; height: 268px; }
+.O .disco { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; box-shadow: 0 14px 30px rgba(15, 2, 4, .5), 0 0 0 3px rgba(230, 216, 183, .55); }
+.O img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#chama { position: absolute; inset: 0; mix-blend-mode: screen; background: radial-gradient(30% 30% at 49% 47%, rgba(255, 200, 120, .95), rgba(255, 150, 80, .3) 50%, transparent 78%); }
+#r1 { top: 372px; }
+#r2 { top: 680px; }
+#r3 { top: 988px; }
+
+.brilho { position: absolute; color: var(--papel); }
+.brilho svg { display: block; width: 100%; height: 100%; }
+
+#colecao { position: absolute; top: 1328px; left: 0; right: 0; text-align: center; font: 400 112px/1 var(--f-assinatura); color: var(--papel); }
+#natal { position: absolute; top: 1404px; left: 0; right: 0; text-align: center; font: 500 92px/1 var(--f-titulo); color: var(--creme); }
+#cta { position: absolute; top: 1528px; left: 0; right: 0; text-align: center; font: 600 23px/1 var(--f-texto); letter-spacing: .3em; text-transform: uppercase; color: var(--papel); }
+</style>
+</head>
+<body>
+<div id="post">
+  <div id="halo"></div>
+  <div id="neve"></div>
+  <div class="moldura" id="moldura"></div>
+  <img id="logo" src="../../logo/logo-creme.svg" alt="babiessencia">
+
+  <div class="linha" id="r1"><span class="letra H">H</span><div class="O"><div class="disco"><img src="../../img/natal/o-margarida.jpg" alt="Vela de margarida vista de cima"></div></div><span class="letra ex">!</span></div>
+  <div class="linha" id="r2"><span class="letra H">H</span><div class="O"><div class="disco"><img src="../../img/natal/o-vela-acesa.jpg" alt="Vela acesa vista de cima"><div id="chama"></div></div></div><span class="letra ex">!</span></div>
+  <div class="linha" id="r3"><span class="letra H">H</span><div class="O"><div class="disco"><img src="../../img/natal/o-tag-carinho.jpg" alt="Tag kraft escrita com muito carinho para você"></div></div><span class="letra ex">!</span></div>
+
+  <div id="brilhos"></div>
+  <div id="colecao">Coleção</div>
+  <div id="natal">Natal Encantado</div>
+  <div id="cta">Encomende pelo direct</div>
+</div>
+
+<script>
+const DURACAO = 8.5;
+const $ = id => document.getElementById(id);
+const lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const prog = (t, ini, fim) => lim((t - ini) / (fim - ini));
+const saida3 = p => 1 - Math.pow(1 - p, 3);
+const saida4 = p => 1 - Math.pow(1 - p, 4);
+const suave = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const volta = p => { const c = 1.7; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+const tremor = t => .5 + .22 * Math.sin(t * 11.3) + .16 * Math.sin(t * 6.1 + 1.3) + .12 * Math.sin(t * 23.7 + .4);
+
+const linhas = ['r1', 'r2', 'r3'].map(id => {
+  const r = $(id);
+  return { H: r.querySelector('.H'), O: r.querySelector('.O'), ex: r.querySelector('.ex') };
+});
+
+const ESTRELA = '<svg viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></svg>';
+const BRILHOS = [
+  { x: 150, y: 420, s: 36, ini: 1.2, per: 2.6, fase: 0 },
+  { x: 900, y: 560, s: 28, ini: 1.9, per: 2.1, fase: 1.4 },
+  { x: 120, y: 900, s: 24, ini: 2.4, per: 2.9, fase: 2.2 },
+  { x: 920, y: 1150, s: 40, ini: 3.0, per: 2.4, fase: .6 },
+  { x: 170, y: 1300, s: 22, ini: 3.6, per: 2.2, fase: 2.8 },
+  { x: 880, y: 1330, s: 26, ini: 3.8, per: 2.7, fase: 1.9 },
+];
+const elsBrilho = BRILHOS.map(b => {
+  const d = document.createElement('div');
+  d.className = 'brilho';
+  Object.assign(d.style, { left: b.x + 'px', top: b.y + 'px', width: b.s + 'px', height: b.s + 'px' });
+  d.innerHTML = ESTRELA; $('brilhos').appendChild(d); return d;
+});
+let semente = 11;
+const acaso = () => (semente = (semente * 16807) % 2147483647) / 2147483647;
+const NEVE = Array.from({ length: 46 }, () => ({
+  x: acaso() * 1080, y0: acaso() * 1920, v: 40 + acaso() * 70, r: 1.4 + acaso() * 3.4,
+  a: .25 + acaso() * .5, oscila: 10 + acaso() * 26, fase: acaso() * 6.28,
+}));
+const elsNeve = NEVE.map(n => {
+  const d = document.createElement('div');
+  d.className = 'floco'; Object.assign(d.style, { width: n.r * 2 + 'px', height: n.r * 2 + 'px' });
+  $('neve').appendChild(d); return d;
+});
+
+function escrever(el, p) {
+  const borda = -12 + p * 124;
+  const m = `linear-gradient(90deg, #000 ${borda - 10}%, transparent ${borda}%)`;
+  el.style.webkitMaskImage = m; el.style.maskImage = m; el.style.opacity = p > 0 ? 1 : 0;
+}
+
+const RAIO = 134;
+function render(t) {
+  $('halo').style.opacity = (.8 + .2 * tremor(t * .5)) * saida3(prog(t, 0, 1));
+  $('moldura').style.opacity = saida3(prog(t, 0, .8));
+  const pl = saida3(prog(t, .2, 1));
+  Object.assign($('logo').style, { opacity: pl, transform: `translateY(${(1 - pl) * -12}px)` });
+
+  linhas.forEach((l, i) => {
+    const s = .6 + i * .75;
+    const ph = saida3(prog(t, s, s + .6));
+    Object.assign(l.H.style, { opacity: ph, transform: `translateX(${(1 - ph) * -50}px)` });
+    // o "O" rola da direita até o lugar
+    const po = saida4(prog(t, s + .15, s + 1.05));
+    const desl = (1 - po) * 560;
+    const ang = desl / RAIO * 57.2958;
+    const resp = po >= 1 ? 1 + .012 * Math.sin((t - s) * 2.4 + i) : 1;
+    Object.assign(l.O.style, { opacity: lim(po * 4), transform: `translateX(${desl}px) rotate(${ang}deg) scale(${resp})` });
+    const pe = prog(t, s + .85, s + 1.3);
+    Object.assign(l.ex.style, { opacity: saida3(lim(pe * 3)), transform: `translateY(${(1 - volta(pe)) * -70}px)` });
+  });
+  $('chama').style.opacity = .35 + .5 * tremor(t);
+
+  escrever($('colecao'), suave(prog(t, 3.3, 4.5)));
+  const pn = saida3(prog(t, 3.9, 4.8));
+  Object.assign($('natal').style, { opacity: pn, transform: `translateY(${(1 - pn) * 26}px)` });
+  const pc = saida3(prog(t, 4.6, 5.4));
+  Object.assign($('cta').style, { opacity: pc, letterSpacing: (.5 - .2 * pc) + 'em' });
+
+  BRILHOS.forEach((b, i) => {
+    const ent = saida3(prog(t, b.ini, b.ini + .6));
+    const pisca = .45 + .55 * (.5 + .5 * Math.sin((t / b.per) * 6.283 + b.fase));
+    Object.assign(elsBrilho[i].style, { opacity: .9 * ent * pisca, transform: `scale(${(.3 + .7 * ent) * (.8 + .2 * pisca)}) rotate(${t * 12 + b.fase * 20}deg)` });
+  });
+  const entN = saida3(prog(t, .2, 1.6));
+  NEVE.forEach((n, i) => {
+    const y = ((n.y0 + n.v * t) % 1960 + 1960) % 1960 - 20;
+    const x = n.x + Math.sin(t * .9 + n.fase) * n.oscila;
+    Object.assign(elsNeve[i].style, { transform: `translate(${x}px, ${y}px)`, opacity: n.a * entN });
+  });
+}
+
+window.render = render;
+window.STORY = { duracao: DURACAO, largura: 1080, altura: 1920 };
+if (new URLSearchParams(location.search).has('render')) render(0);
+else {
+  document.body.classList.add('previa');
+  const ajustar = () => document.documentElement.style.setProperty('--escala', Math.min(innerHeight / 1960, innerWidth / 1100));
+  ajustar(); addEventListener('resize', ajustar);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) render(DURACAO);
+  else { let t0 = null; const tocar = ts => { if (t0 === null) t0 = ts; render(((ts - t0) / 1000) % (DURACAO + 1.5)); requestAnimationFrame(tocar); }; requestAnimationFrame(tocar); }
+}
+</script>
+</body>
+</html>

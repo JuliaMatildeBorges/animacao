@@ -10,7 +10,8 @@ Manual de marca da @babiessencia (velas artesanais), montado a partir do perfil 
 | `logo/png/*.png` | As mesmas versões em PNG com fundo transparente, para o Canva. |
 | `logo/png/foto-de-perfil-1080.png` | Foto de perfil pronta, 1080 × 1080. |
 | `img/` | Fotos dos posts usadas no manual, recortadas sem a interface do Instagram. |
-| `posts/natal/` | Natal: `post-natal.png` (feed, 1080 × 1350), `story-natal.mp4` (Stories animado, 1080 × 1920, 10 s), os HTML editáveis e `legenda.txt`. |
+| `posts/natal/` | Natal: `post-natal.png` e `post-bola.png` (feed, 1080 × 1350), `story-natal.mp4` e `story-hohoho.mp4` (Stories animados, 1080 × 1920), os HTML editáveis e as legendas. |
+| `img/natal/` | Recortes redondos dos produtos (os “O” do HO! HO! HO!) e a cena da Coleção Natal Encantado, tirada do post da Babi. |
 
 ## Sobre o logo
 
