@@ -1,0 +1,1147 @@
+<title>Manual de Marca Babi Essência</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Manual de marca da Babi Essência: logo, cores, tipografia, fotografia, tom de voz e aplicações no Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap">
+<style>
+/* Conceito: caderno de ateliê. Papel creme, fio fino com o ramo do logo abrindo cada capítulo,
+   etiquetas kraft como marcadores. Uma única faixa vinho (o manifesto) concentra o peso visual. */
+:root {
+  --vinho: #561A1E;
+  --cobre: #A05C4A;
+  --creme: #F8EFE2;
+  --papel: #E6D8B7;
+  --kraft: #A68B6B;
+  --fio: #BDA9A6;
+  --tinta-suave: #6E4A45;
+  --branco-cera: #FFFCF7;
+  --sombra: rgba(86, 26, 30, .12);
+
+  --f-titulo: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
+  --f-texto: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --f-assinatura: "Pinyon Script", "Snell Roundhand", "Apple Chancery", cursive;
+
+  --t-rotulo: .72rem;
+  --t-pequeno: .85rem;
+  --t-texto: 1rem;
+  --t-h3: 1.6rem;
+  --t-h2: clamp(2.4rem, 6vw, 3.8rem);
+  --largura: 1080px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--vinho);
+  font-family: var(--f-texto);
+  font-weight: 400;
+  font-size: var(--t-texto);
+  line-height: 1.7;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4 { font-family: var(--f-titulo); font-weight: 500; line-height: 1.1; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--cobre); outline-offset: 3px; }
+
+.miolo {
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.rotulo {
+  font-family: var(--f-texto);
+  font-size: var(--t-rotulo);
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--tinta-suave);
+}
+.texto-suave { color: var(--tinta-suave); }
+.assinatura { font-family: var(--f-assinatura); font-weight: 400; line-height: 1; }
+
+/* ---------- divisor: fio + ramo + fio (vem do próprio logo) ---------- */
+.divisor { display: flex; align-items: center; gap: 14px; }
+.divisor::before, .divisor::after { content: ""; flex: 1; height: 1px; background: var(--fio); }
+.divisor img { width: 44px; height: auto; }
+
+/* ---------- capa ---------- */
+.capa { padding-block: clamp(40px, 8vw, 88px) clamp(32px, 6vw, 64px); }
+.capa-grade { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.capa-texto { display: grid; gap: 28px; min-width: 0; }
+.capa-logo { width: min(100%, 520px); }
+.capa h1 { font-size: clamp(1.1rem, 2.4vw, 1.3rem); font-family: var(--f-texto); font-weight: 500; letter-spacing: .32em; text-transform: uppercase; color: var(--cobre); }
+.capa-sub { font-family: var(--f-titulo); font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.3; font-style: italic; max-width: 26ch; }
+.capa-assina { font-size: 2.4rem; color: var(--cobre); }
+.capa-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.polaroides { position: relative; aspect-ratio: 1 / 1.08; max-width: 100%; }
+.polaroide {
+  position: absolute; background: var(--branco-cera); padding: 10px 10px 34px;
+  box-shadow: 0 1px 2px var(--sombra), 0 10px 30px var(--sombra);
+  width: 62%;
+}
+.polaroide img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+.polaroide figcaption { font-family: var(--f-assinatura); font-size: 1.25rem; text-align: center; padding-top: 6px; color: var(--vinho); }
+.polaroide:nth-child(1) { left: 0; top: 4%; transform: rotate(-5deg); }
+.polaroide:nth-child(2) { right: 0; top: 0; transform: rotate(4deg); width: 52%; }
+.polaroide:nth-child(3) { left: 22%; bottom: 0; transform: rotate(1.5deg); width: 56%; }
+
+.indice { margin-top: clamp(36px, 6vw, 60px); display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 24px; border-top: 1px solid var(--fio); }
+.indice a { display: flex; gap: 10px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--fio); text-decoration: none; font-family: var(--f-titulo); font-size: 1.2rem; }
+.indice a span { font-family: var(--f-texto); font-size: var(--t-rotulo); color: var(--cobre); letter-spacing: .1em; }
+.indice a:hover { color: var(--cobre); }
+
+/* ---------- capítulos ---------- */
+.capitulo { padding-block: clamp(48px, 7vw, 84px); }
+.cap-cabeca { display: grid; gap: 18px; margin-bottom: clamp(32px, 5vw, 56px); }
+.cap-linha { display: flex; align-items: center; gap: 16px; }
+.etiqueta {
+  position: relative; display: inline-flex; align-items: center; gap: 8px;
+  background: var(--kraft); color: var(--branco-cera);
+  font-size: var(--t-rotulo); font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+  padding: 6px 14px 6px 22px; clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%);
+  white-space: nowrap;
+}
+.etiqueta::before { content: ""; position: absolute; left: 11px; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: var(--creme); }
+.cap-linha .divisor { flex: 1; }
+.cap-cabeca h2 { font-size: var(--t-h2); font-weight: 500; }
+.cap-cabeca h2 em { font-family: var(--f-assinatura); font-style: normal; color: var(--cobre); font-size: 1.05em; padding-left: .08em; }
+.cap-intro { max-width: 62ch; font-size: 1.05rem; color: var(--tinta-suave); }
+.bloco { display: grid; gap: 18px; }
+.bloco + .bloco, .fontes + .bloco { margin-top: clamp(40px, 6vw, 64px); }
+.bloco > * { min-width: 0; }
+.bloco h3 { font-size: var(--t-h3); font-weight: 600; }
+.bloco > p { max-width: 64ch; }
+
+.grade-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 36px); }
+.grade-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.6vw, 28px); }
+.grade-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 22px); }
+
+/* ---------- ponto de partida ---------- */
+.partida { border-top: 1px solid var(--fio); border-bottom: 1px solid var(--fio); padding-block: clamp(36px, 6vw, 56px); }
+.partida-grade { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); }
+.partida h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+.lista-traco { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.lista-traco li { position: relative; padding-left: 22px; font-size: .95rem; }
+.lista-traco li::before { content: ""; position: absolute; left: 0; top: .8em; width: 12px; height: 1px; background: var(--cobre); }
+.lista-traco strong { font-weight: 600; }
+.partida h3 { font-family: var(--f-texto); font-size: var(--t-rotulo); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--cobre); margin-bottom: 14px; }
+.miniaturas { display: flex; gap: 10px; margin-top: 18px; }
+.miniaturas img { width: 92px; aspect-ratio: 3 / 4; object-fit: cover; border: 1px solid var(--fio); }
+
+/* ---------- essência ---------- */
+.pilares { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--fio); }
+.pilar { padding: 22px 20px 6px 0; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.pilar + .pilar { padding-left: 20px; border-left: 1px solid var(--fio); }
+.pilar svg { width: 34px; height: 34px; color: var(--cobre); }
+.pilar h4 { font-size: 1.45rem; font-weight: 600; }
+.pilar p { font-size: .92rem; color: var(--tinta-suave); }
+
+.e-nao { display: grid; gap: 0; }
+.e-nao div { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--fio); }
+.e-nao div:first-child { border-top: 1px solid var(--fio); }
+.e-nao b { font-family: var(--f-titulo); font-size: 1.35rem; font-weight: 600; }
+.e-nao i { font-style: normal; font-size: var(--t-rotulo); letter-spacing: .16em; text-transform: uppercase; color: var(--cobre); }
+.e-nao span { color: var(--tinta-suave); font-size: .95rem; }
+
+.produtos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; }
+.produto { display: grid; gap: 10px; align-content: start; }
+.produto img { aspect-ratio: 4 / 5; object-fit: cover; }
+.produto h4 { font-size: 1.3rem; font-weight: 600; }
+.produto p { font-size: .88rem; color: var(--tinta-suave); }
+
+.manifesto { background: var(--vinho); color: var(--creme); padding-block: clamp(64px, 10vw, 112px); }
+.manifesto .miolo { display: grid; gap: 32px; justify-items: center; text-align: center; }
+.manifesto img.marca { width: min(78%, 380px); }
+.manifesto blockquote { margin: 0; font-family: var(--f-titulo); font-size: clamp(1.5rem, 3.6vw, 2.35rem); line-height: 1.35; font-style: italic; max-width: 30ch; }
+.manifesto .rotulo { color: var(--papel); }
+.manifesto .slogan { font-family: var(--f-titulo); font-size: clamp(1rem, 2vw, 1.2rem); letter-spacing: .28em; text-transform: uppercase; color: var(--papel); }
+.manifesto .divisor { width: min(100%, 420px); }
+.manifesto .divisor::before, .manifesto .divisor::after { background: rgba(248, 239, 226, .35); }
+
+/* ---------- logo ---------- */
+.palco { background: var(--branco-cera); border: 1px solid var(--fio); padding: clamp(36px, 8vw, 88px) clamp(20px, 8vw, 96px); display: grid; place-items: center; }
+.palco img { width: min(100%, 620px); }
+.anatomia { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; counter-reset: parte; }
+.anatomia div { display: grid; gap: 6px; padding-top: 14px; border-top: 1px solid var(--vinho); }
+.anatomia b { font-family: var(--f-titulo); font-size: 1.3rem; font-weight: 600; }
+.anatomia span { font-size: .9rem; color: var(--tinta-suave); }
+
+.versoes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.versao { display: grid; gap: 10px; align-content: start; }
+.versao .fundo { aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 12%; border: 1px solid var(--fio); }
+.versao .fundo img { width: 100%; max-height: 100%; object-fit: contain; }
+.versao .fundo.simb img { width: 34%; }
+.versao h4 { font-family: var(--f-texto); font-size: .9rem; font-weight: 600; }
+.versao p { font-size: .85rem; color: var(--tinta-suave); }
+.f-branco { background: var(--branco-cera); }
+.f-creme { background: var(--creme); }
+.f-vinho { background: var(--vinho); }
+.f-cobre { background: var(--cobre); }
+.f-kraft { background: var(--kraft); }
+.f-papel { background: var(--papel); }
+
+.protecao-grade { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 40px); align-items: center; }
+.protecao { position: relative; background: var(--branco-cera); border: 1px solid var(--fio); padding: clamp(28px, 6vw, 56px); }
+.protecao .area { position: relative; outline: 1px dashed var(--cobre); outline-offset: 0; padding: 8%; }
+.protecao .area img { width: 100%; }
+.protecao .x { position: absolute; font-family: var(--f-titulo); font-style: italic; font-size: 1.1rem; color: var(--cobre); }
+.protecao .x.t { top: 1%; left: 50%; transform: translateX(-50%); }
+.protecao .x.l { left: 2.4%; top: 50%; transform: translateY(-50%); }
+.protecao .x.r { right: 2.4%; top: 50%; transform: translateY(-50%); }
+.protecao .x.b { bottom: 1%; left: 50%; transform: translateX(-50%); }
+.minimos { display: grid; gap: 16px; }
+.minimo { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--fio); }
+.minimo .amostra { display: grid; place-items: center start; }
+.minimo b { display: block; font-family: var(--f-titulo); font-size: 1.15rem; font-weight: 600; }
+.minimo span { font-size: .85rem; color: var(--tinta-suave); font-variant-numeric: tabular-nums; }
+
+.avatar-comp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 560px; }
+.avatar-comp figure { margin: 0; display: grid; gap: 10px; justify-items: center; text-align: center; }
+.avatar { width: 100%; max-width: 190px; aspect-ratio: 1; border-radius: 50%; background: #fff; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--fio); }
+.avatar img { width: 80%; }
+.avatar.novo { background: var(--branco-cera); }
+.avatar.novo img { width: 78%; }
+.avatar-comp figcaption { font-size: .85rem; color: var(--tinta-suave); }
+.avatar-comp figcaption b { color: var(--vinho); font-weight: 600; display: block; }
+
+.erros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.erro { display: grid; gap: 8px; align-content: start; }
+.erro .fundo { position: relative; aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 14%; background: var(--branco-cera); border: 1px solid var(--fio); overflow: hidden; }
+.erro .fundo img { width: 100%; }
+.erro .fundo::after {
+  content: ""; position: absolute; right: 10px; top: 10px; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--vinho) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7 7l8 8M15 7l-8 8' stroke='%23F8EFE2' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+.erro p { font-size: .88rem; }
+.e1 img { transform: scale(1.3, .72); }
+.e2 img { filter: hue-rotate(170deg) saturate(1.6); }
+.e3 img { filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, .55)); }
+.e4 img { transform: rotate(-14deg); }
+.e5 .fundo { background: url("img/producao-cima.jpg") center / cover; }
+.e6 span { font-family: var(--f-texto); font-weight: 600; font-size: clamp(1.1rem, 2.8vw, 1.6rem); letter-spacing: -.01em; color: var(--vinho); }
+
+/* ---------- cores ---------- */
+.paleta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.cor { display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--fio); background: var(--branco-cera); min-width: 0; }
+.cor .chip { aspect-ratio: 16 / 10; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
+.cor .chip .assinatura { font-size: 2rem; }
+.cor .chip small { font-size: var(--t-rotulo); letter-spacing: .16em; text-transform: uppercase; font-weight: 500; }
+.cor .dados { padding: 14px 16px 16px; display: grid; gap: 4px; }
+.cor .dados h4 { font-size: 1.35rem; font-weight: 600; }
+.cor .dados dl { margin: 6px 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 12px; font-size: .82rem; font-variant-numeric: tabular-nums; }
+.cor .dados dt { color: var(--tinta-suave); letter-spacing: .08em; }
+.cor .dados dd { margin: 0; }
+.cor .dados p { font-size: .84rem; color: var(--tinta-suave); margin-top: 6px; }
+.copiar { justify-self: start; font: 500 var(--t-rotulo) / 1 var(--f-texto); letter-spacing: .12em; text-transform: uppercase; background: none; border: 1px solid var(--fio); color: var(--vinho); padding: 7px 10px; cursor: pointer; margin-top: 8px; }
+.copiar:hover { border-color: var(--vinho); }
+.copiar:focus-visible { outline: 2px solid var(--cobre); outline-offset: 2px; }
+.paleta.apoio .chip { aspect-ratio: 16 / 7; }
+
+.proporcao { display: flex; height: 64px; border: 1px solid var(--fio); }
+.proporcao div { display: flex; align-items: flex-end; padding: 8px 10px; font-size: var(--t-rotulo); letter-spacing: .1em; font-weight: 500; min-width: 0; overflow: hidden; white-space: nowrap; }
+.legenda-prop { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: .85rem; color: var(--tinta-suave); }
+
+.combos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.combo { padding: 18px 16px; display: grid; gap: 4px; min-height: 120px; align-content: space-between; border: 1px solid var(--fio); }
+.combo b { font-family: var(--f-titulo); font-size: 1.6rem; font-weight: 600; line-height: 1.1; }
+.combo span { font-size: .78rem; letter-spacing: .04em; }
+
+/* ---------- tipografia ---------- */
+.fontes { display: grid; gap: 0; border-top: 1px solid var(--fio); }
+.fonte { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(16px, 4vw, 48px); padding-block: 28px; border-bottom: 1px solid var(--fio); align-items: center; }
+.fonte-info { display: grid; gap: 6px; min-width: 0; }
+.fonte-info h4 { font-family: var(--f-texto); font-size: .95rem; font-weight: 600; }
+.fonte-info p { font-size: .88rem; color: var(--tinta-suave); }
+.fonte-amostra { min-width: 0; overflow-wrap: anywhere; }
+.am-titulo { font-family: var(--f-titulo); font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: 1; font-weight: 500; }
+.am-titulo small { display: block; font-size: .36em; letter-spacing: .3em; text-transform: uppercase; margin-top: 10px; color: var(--cobre); }
+.am-script { font-family: var(--f-assinatura); font-size: clamp(3rem, 8vw, 5.2rem); line-height: 1.1; color: var(--cobre); }
+.am-texto { font-family: var(--f-texto); font-size: 1.05rem; line-height: 1.6; }
+.am-texto span { display: block; font-size: .8rem; letter-spacing: .1em; color: var(--tinta-suave); margin-top: 8px; }
+
+.hierarquia-grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 40px); align-items: center; }
+.cartaz {
+  aspect-ratio: 4 / 5; background: var(--papel); position: relative; overflow: hidden;
+  display: grid; align-content: center; gap: 4%; padding: 10% 9%; container-type: inline-size;
+}
+.cartaz::before { content: ""; position: absolute; inset: 4%; border: 1px solid rgba(86, 26, 30, .35); pointer-events: none; }
+.cartaz .c1 { font-family: var(--f-titulo); font-size: 7cqw; letter-spacing: .4em; text-transform: uppercase; }
+.cartaz .c2 { font-family: var(--f-titulo); font-size: 19cqw; line-height: .9; font-weight: 500; }
+.cartaz .c3 { font-family: var(--f-assinatura); font-size: 20cqw; line-height: .7; color: var(--cobre); margin: -2% 0 4% 30%; }
+.cartaz .c4 { font-family: var(--f-texto); font-size: 4.1cqw; line-height: 1.5; max-width: 30ch; }
+.cartaz .c5 { position: absolute; left: 9%; bottom: 7%; width: 30%; }
+.cartaz .c6 { position: absolute; right: 9%; bottom: 7%; font-family: var(--f-texto); font-size: 3.2cqw; letter-spacing: .2em; text-transform: uppercase; }
+.escala { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.escala th, .escala td { text-align: left; padding: 10px 8px 10px 0; border-bottom: 1px solid var(--fio); vertical-align: baseline; }
+.escala th { font-size: var(--t-rotulo); letter-spacing: .14em; text-transform: uppercase; font-weight: 500; color: var(--tinta-suave); }
+.tabela-rolagem { overflow-x: auto; min-width: 0; }
+
+/* ---------- elementos ---------- */
+.elementos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.elemento { display: grid; gap: 10px; align-content: start; }
+.elemento .vitrine { aspect-ratio: 4 / 3; background: var(--branco-cera); border: 1px solid var(--fio); display: grid; place-items: center; overflow: hidden; position: relative; }
+.elemento h4 { font-family: var(--f-texto); font-size: .9rem; font-weight: 600; }
+.elemento p { font-size: .85rem; color: var(--tinta-suave); }
+.v-fio { width: 78%; }
+.v-ramo img { width: 34%; }
+.papel-picotado {
+  width: 62%; aspect-ratio: 1.3; background: var(--papel); padding: 7px;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, radial-gradient(circle at 6px 6px, transparent 3px, #000 3.5px) -6px -6px / 12px 12px round;
+  mask: linear-gradient(#000 0 0) content-box, radial-gradient(circle at 6px 6px, transparent 3px, #000 3.5px) -6px -6px / 12px 12px round;
+  box-shadow: 0 2px 8px var(--sombra);
+  display: grid; place-items: center; font-family: var(--f-titulo); font-size: 1.4rem; letter-spacing: .3em; text-transform: uppercase;
+}
+.tag-mini { position: relative; width: 44%; aspect-ratio: 1; background: var(--kraft); transform: rotate(-8deg); display: grid; place-items: center; box-shadow: 0 4px 14px var(--sombra); }
+.tag-mini::before { content: ""; position: absolute; top: 9%; left: 50%; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: var(--branco-cera); }
+.tag-mini::after { content: ""; position: absolute; bottom: 92%; left: 50%; width: 1px; height: 60px; background: var(--tinta-suave); transform-origin: bottom; transform: rotate(18deg); }
+.tag-mini span { font-family: var(--f-assinatura); font-size: 1.7rem; color: var(--vinho); }
+.v-icones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; width: 78%; color: var(--cobre); }
+.v-icones svg { width: 100%; height: auto; aspect-ratio: 1; }
+.texturas { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; height: 100%; }
+.texturas div { display: flex; align-items: flex-end; padding: 10px; font-size: var(--t-rotulo); letter-spacing: .14em; text-transform: uppercase; font-weight: 500; }
+.tx-kraft { background: var(--kraft); color: var(--branco-cera); background-image: radial-gradient(rgba(86, 26, 30, .14) 1px, transparent 1.2px); background-size: 5px 5px; }
+.tx-madeira { background: repeating-linear-gradient(176deg, #b08a62 0 6px, #a27d56 6px 9px, #b7926a 9px 16px); color: var(--branco-cera); }
+.tx-organza { background: repeating-linear-gradient(45deg, rgba(255,255,255,.9) 0 2px, rgba(230,216,183,.5) 2px 4px), var(--branco-cera); color: var(--vinho); }
+
+/* ---------- fotografia ---------- */
+.fotos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.foto { margin: 0; display: grid; gap: 8px; align-content: start; }
+.foto img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
+.foto figcaption { font-size: .85rem; color: var(--tinta-suave); }
+.foto figcaption b { display: block; color: var(--vinho); font-weight: 600; }
+.foto.grande { grid-column: span 2; grid-row: span 2; }
+.foto.grande img { aspect-ratio: 1; }
+.cuidados { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.cuidado { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; align-items: center; padding: 14px; border: 1px solid var(--fio); background: var(--branco-cera); }
+.cuidado img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+.cuidado h4 { font-family: var(--f-texto); font-size: .92rem; font-weight: 600; margin-bottom: 6px; }
+.cuidado p { font-size: .86rem; color: var(--tinta-suave); }
+.regras { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; }
+.regras li { padding: 12px 0; border-bottom: 1px solid var(--fio); display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; font-size: .93rem; }
+.regras svg { width: 22px; height: 22px; color: var(--cobre); margin-top: 2px; }
+
+/* ---------- voz ---------- */
+.tracos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.traco { background: var(--branco-cera); border: 1px solid var(--fio); padding: 22px; display: grid; gap: 14px; align-content: start; }
+.traco h4 { font-size: 1.5rem; font-weight: 600; }
+.traco > p { font-size: .9rem; color: var(--tinta-suave); }
+.par { display: grid; gap: 8px; }
+.par div { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 10px; font-size: .92rem; align-items: baseline; }
+.par i { font-style: normal; font-size: var(--t-rotulo); letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+.par .sim i { color: var(--cobre); }
+.par .nao { color: var(--tinta-suave); }
+.par .nao span { text-decoration: line-through; text-decoration-color: rgba(86, 26, 30, .4); }
+.par .nao i { color: var(--tinta-suave); }
+
+.legenda-grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 40px); align-items: start; }
+.passos { list-style: none; margin: 0; padding: 0; counter-reset: passo; display: grid; gap: 0; }
+.passos li { counter-increment: passo; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 10px; padding: 14px 0; border-bottom: 1px solid var(--fio); }
+.passos li:first-child { border-top: 1px solid var(--fio); }
+.passos li::before { content: counter(passo); font-family: var(--f-titulo); font-size: 1.7rem; line-height: 1; color: var(--cobre); }
+.passos b { display: block; font-weight: 600; }
+.passos span { font-size: .9rem; color: var(--tinta-suave); }
+.celular { background: #fff; border: 1px solid var(--fio); border-radius: 22px; padding: 16px; display: grid; gap: 12px; box-shadow: 0 10px 30px var(--sombra); font-size: .9rem; line-height: 1.55; color: #262626; max-width: 420px; }
+.celular .topo { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: .85rem; }
+.celular .topo .av { width: 32px; height: 32px; border-radius: 50%; border: 1px solid #ddd; display: grid; place-items: center; overflow: hidden; background: #fff; }
+.celular .topo .av img { width: 84%; }
+.celular .img { aspect-ratio: 4 / 5; background: center / cover; border-radius: 4px; }
+.celular .leg b { font-weight: 600; }
+.celular .leg .tags { color: #00376b; }
+.palavras { display: flex; flex-wrap: wrap; gap: 8px; }
+.palavras span { border: 1px solid var(--fio); padding: 6px 12px; border-radius: 999px; font-size: .88rem; background: var(--branco-cera); }
+.palavras.evitar span { color: var(--tinta-suave); text-decoration: line-through; text-decoration-color: rgba(86, 26, 30, .35); background: transparent; }
+.emojis { display: flex; flex-wrap: wrap; gap: 10px; }
+.emojis div { display: grid; justify-items: center; gap: 4px; padding: 12px 14px; border: 1px solid var(--fio); background: var(--branco-cera); min-width: 92px; }
+.emojis b { font-size: 1.6rem; font-weight: 400; line-height: 1.2; }
+.emojis span { font-size: .78rem; color: var(--tinta-suave); text-align: center; }
+
+/* ---------- instagram ---------- */
+.formatos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: end; }
+.formato { display: grid; gap: 10px; justify-items: center; text-align: center; }
+.formato .moldura { position: relative; width: 100%; border: 1px solid var(--vinho); background: var(--branco-cera); }
+.formato .seguro { position: absolute; border: 1px dashed var(--cobre); background: rgba(160, 92, 74, .08); display: grid; place-items: center; font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: var(--cobre); text-align: center; padding: 4px; }
+.formato b { font-family: var(--f-titulo); font-size: 1.2rem; font-weight: 600; }
+.formato span { font-size: .8rem; color: var(--tinta-suave); font-variant-numeric: tabular-nums; }
+
+.perfil-grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(20px, 4vw, 44px); align-items: start; }
+.grade-ig { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; background: #fff; padding: 3px; border: 1px solid var(--fio); }
+.grade-ig > * { aspect-ratio: 3 / 4; overflow: hidden; position: relative; container-type: inline-size; }
+.grade-ig img { width: 100%; height: 100%; object-fit: cover; }
+.t-frase { background: var(--creme); display: grid; place-items: center; text-align: center; padding: 10%; }
+.t-frase p { font-family: var(--f-titulo); font-size: 10cqw; font-style: italic; line-height: 1.2; }
+.t-frase .assinatura { font-size: 15cqw; color: var(--cobre); display: block; }
+.t-produto { background: var(--vinho); color: var(--creme); display: grid; align-content: center; justify-items: center; gap: 4%; text-align: center; padding: 10%; }
+.t-produto small { font-size: 5.4cqw; letter-spacing: .3em; text-transform: uppercase; }
+.t-produto b { font-family: var(--f-titulo); font-size: 17cqw; font-weight: 500; line-height: .95; }
+.t-produto .assinatura { font-size: 17cqw; color: var(--papel); margin-top: -6%; }
+.t-produto .preco { margin-top: 6%; font-size: 5cqw; letter-spacing: .14em; text-transform: uppercase; border: 1px solid rgba(248,239,226,.5); padding: 3% 6%; }
+.t-bastidor { display: grid; }
+.t-bastidor img { grid-area: 1 / 1; }
+.t-bastidor p { grid-area: 1 / 1; align-self: end; margin: 0 8% 10%; background: var(--creme); padding: 5% 7%; font-family: var(--f-titulo); font-size: 9cqw; line-height: 1.1; justify-self: start; }
+.t-bastidor p span { display: block; font-family: var(--f-texto); font-size: 4.6cqw; letter-spacing: .2em; text-transform: uppercase; color: var(--cobre); margin-bottom: 4%; }
+.t-dica { background: var(--papel); display: grid; align-content: center; gap: 6%; padding: 12%; }
+.t-dica small { font-size: 5cqw; letter-spacing: .26em; text-transform: uppercase; color: var(--cobre); font-weight: 500; }
+.t-dica b { font-family: var(--f-titulo); font-size: 12cqw; font-weight: 500; line-height: 1.05; }
+.t-dica p { font-size: 5.6cqw; line-height: 1.45; }
+.ritmo { display: grid; gap: 12px; }
+.ritmo > div { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; align-items: start; }
+.ritmo i { width: 14px; height: 14px; margin-top: 5px; border: 1px solid var(--vinho); }
+.ritmo b { font-weight: 600; }
+.ritmo span { display: block; font-size: .9rem; color: var(--tinta-suave); }
+
+.destaques { display: flex; flex-wrap: wrap; gap: clamp(14px, 3vw, 28px); }
+.destaque { display: grid; gap: 8px; justify-items: center; width: 104px; text-align: center; }
+.destaque .bola { width: 96px; height: 96px; border-radius: 50%; padding: 3px; border: 1px solid var(--fio); background: var(--branco-cera); }
+.destaque .bola > div { width: 100%; height: 100%; border-radius: 50%; background: var(--creme); display: grid; place-items: center; align-content: center; gap: 2px; box-shadow: inset 0 0 0 4px var(--creme), inset 0 0 0 5px var(--papel); }
+.destaque .bola svg { width: 34px; height: 34px; color: var(--cobre); }
+.destaque .bola small { font-family: var(--f-titulo); font-size: .56rem; letter-spacing: .16em; text-transform: uppercase; color: var(--vinho); font-weight: 600; }
+.destaque span { font-size: .82rem; }
+.destaque.atual .bola { overflow: hidden; padding: 0; }
+.destaque.atual .bola img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.22); border-radius: 50%; }
+
+.bio { background: #fff; border: 1px solid var(--fio); padding: 18px 20px; font-size: .92rem; line-height: 1.55; color: #262626; max-width: 420px; }
+.bio b { font-weight: 600; display: block; }
+.bio .cat { color: #737373; }
+
+/* ---------- embalagem ---------- */
+.mesa { background: var(--papel); overflow: hidden; padding: clamp(28px, 5vw, 56px); padding-top: clamp(64px, 10vw, 96px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 4vw, 40px); align-items: center; justify-items: center; }
+.mesa figure { margin: 0; display: grid; gap: 14px; justify-items: center; text-align: center; width: 100%; }
+.mesa figcaption { font-size: .85rem; color: var(--tinta-suave); }
+.mesa figcaption b { display: block; color: var(--vinho); font-weight: 600; }
+.tag { position: relative; width: min(100%, 230px); aspect-ratio: 1; background: var(--kraft); transform: rotate(-6deg); box-shadow: 0 6px 20px rgba(86,26,30,.18); display: grid; place-items: center; text-align: center; color: var(--vinho); container-type: inline-size;
+  background-image: radial-gradient(rgba(86, 26, 30, .12) 1px, transparent 1.2px); background-size: 5px 5px; }
+.tag .furo { position: absolute; top: 7%; left: 50%; width: 6%; aspect-ratio: 1; margin-left: -3%; border-radius: 50%; background: var(--papel); box-shadow: inset 0 0 0 2px rgba(86,26,30,.2); }
+.tag .barbante { position: absolute; bottom: 90%; left: 50%; width: 1.5px; height: 46%; background: #8a6a4a; transform-origin: bottom; transform: rotate(-24deg); }
+.tag .barbante.b2 { transform: rotate(16deg); }
+.tag p { font-family: var(--f-titulo); font-size: 11cqw; font-style: italic; line-height: 1; }
+.tag .assinatura { font-size: 25cqw; display: block; margin: 2% 0 -2%; }
+.tag .cor-t { color: var(--vinho); }
+.tag.verso { transform: rotate(5deg); }
+.tag.verso img { width: 74%; }
+.tag.verso small { display: block; font-size: 6cqw; letter-spacing: .16em; margin-top: 8%; text-transform: uppercase; }
+.tag.verso .linha { display: block; margin: 6% auto 0; width: 66%; border-bottom: 1px solid rgba(86,26,30,.5); font-size: 6cqw; text-align: left; padding-bottom: 1%; font-family: var(--f-texto); font-style: normal; letter-spacing: .08em; text-transform: uppercase; }
+.selo { width: min(100%, 200px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #a07a55, #8a6644 70%); padding: 9%; box-shadow: 0 6px 18px rgba(86,26,30,.18); }
+.selo svg { width: 100%; height: 100%; display: block; }
+.cartao { width: min(100%, 260px); aspect-ratio: 9 / 5.4; background: var(--branco-cera); box-shadow: 0 6px 20px rgba(86,26,30,.14); display: grid; place-items: center; align-content: center; gap: 6%; padding: 7%; text-align: center; transform: rotate(-2deg); container-type: inline-size; }
+.cartao p { font-family: var(--f-titulo); font-size: 7.6cqw; line-height: 1.25; font-style: italic; }
+.cartao .assinatura { font-size: 12cqw; color: var(--cobre); }
+.medidas { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 28px; }
+.medidas div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--fio); font-size: .92rem; }
+.medidas span { color: var(--tinta-suave); font-variant-numeric: tabular-nums; text-align: right; }
+
+/* ---------- rodapé ---------- */
+.rodape { background: var(--vinho); color: var(--creme); padding-block: clamp(48px, 8vw, 80px); }
+.rodape .miolo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+.rodape img { width: min(100%, 300px); }
+.rodape p { font-size: .88rem; color: var(--papel); }
+.rodape .rotulo { color: var(--papel); }
+.arquivos { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; font-size: .84rem; }
+.arquivos code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .8rem; color: var(--creme); }
+
+.aviso { font-size: .82rem; color: var(--tinta-suave); border-left: 2px solid var(--cobre); padding-left: 12px; max-width: 70ch; }
+
+@media (max-width: 860px) {
+  .capa-grade, .protecao-grade, .hierarquia-grade, .legenda-grade, .perfil-grade, .partida-grade, .grade-2 { grid-template-columns: minmax(0, 1fr); }
+  .polaroides { max-width: 440px; width: 100%; justify-self: center; }
+  .pilares { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pilar:nth-child(3) { padding-left: 0; border-left: 0; }
+  .pilar:nth-child(n+3) { border-top: 1px solid var(--fio); }
+  .versoes, .erros, .elementos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .combos, .formatos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cuidados, .tracos, .regras { grid-template-columns: minmax(0, 1fr); }
+  .mesa { grid-template-columns: minmax(0, 1fr); }
+  .fonte { grid-template-columns: minmax(0, 1fr); }
+  .rodape .miolo { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .paleta, .anatomia, .elementos { grid-template-columns: minmax(0, 1fr); }
+  .proporcao div { font-size: 0; padding: 0; }
+  .pilares { grid-template-columns: minmax(0, 1fr); }
+  .pilar, .pilar + .pilar { padding-left: 0; border-left: 0; }
+  .pilar + .pilar { border-top: 1px solid var(--fio); }
+  .grade-3 { grid-template-columns: minmax(0, 1fr); }
+  .cuidado { grid-template-columns: 100px minmax(0, 1fr); }
+  .e-nao div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .e-nao i { display: none; }
+  .minimo { grid-template-columns: 86px minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .copiar { transition: border-color .2s; }
+}
+@page { margin: 56px 0 48px; }
+@media print {
+  body { font-size: 10.5pt; }
+  .capitulo { break-before: page; padding-block: 0 8mm; }
+  .manifesto { break-before: page; }
+  .rodape { break-before: page; }
+  .copiar { display: none; }
+  .bloco, figure, .cor, .traco, .erro, .versao, .elemento, .fonte, .cuidado, .formato, .mesa, .palco, .protecao-grade { break-inside: avoid; }
+  .cap-cabeca { break-after: avoid; }
+  .indice a { padding: 6px 0; }
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-vela" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 15.5c-2.6-2.4-2.6-5.6 0-9 2.6 3.4 2.6 6.6 0 9z"/><path d="M24 16v4"/><path d="M13 21h22"/><path d="M14.5 21v16.5a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4V21"/><path d="M14.5 27h19"/><path d="M24 34.5s-3-1.8-3-3.6a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 1.8-3 3.6-3 3.6z"/></g></symbol>
+    <symbol id="i-pote" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7h12l-1 7H19z"/><path d="M17 14h14v3.5H17z"/><path d="M16 17.5h16a3.5 3.5 0 0 1 3.5 3.5v15a5 5 0 0 1-5 5h-13a5 5 0 0 1-5-5V21a3.5 3.5 0 0 1 3.5-3.5z"/><path d="M12.5 27c4 1.2 8 1.2 11.5 0s7.5-1.2 11.5 0"/><path d="M21 10h1M25 11h1"/></g></symbol>
+    <symbol id="i-coracao" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 39s-13.5-8.2-13.5-17.3A7.2 7.2 0 0 1 24 18.4a7.2 7.2 0 0 1 13.5 3.3C37.5 30.8 24 39 24 39z"/><path d="M31 12l1.5-3M35 14l3-1.5M27 11l-.5-3"/></g></symbol>
+    <symbol id="i-presente" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 23h26v17H11z"/><path d="M9 17h30v6H9z"/><path d="M24 17v23"/><path d="M24 17c-2.5-5.5-9.5-6.5-9.5-2.5 0 2.2 4 2.5 9.5 2.5z"/><path d="M24 17c2.5-5.5 9.5-6.5 9.5-2.5 0 2.2-4 2.5-9.5 2.5z"/></g></symbol>
+    <symbol id="i-mensagem" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11h30a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2H22l-8 6v-6H9a2 2 0 0 1-2-2V13a2 2 0 0 1 2-2z"/><path d="M24 27.5s-5-3-5-6a2.6 2.6 0 0 1 5-1.2 2.6 2.6 0 0 1 5 1.2c0 3-5 6-5 6z"/></g></symbol>
+    <symbol id="i-gota" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7c6.5 9 10.5 14.5 10.5 20.5a10.5 10.5 0 0 1-21 0C13.5 21.5 17.5 16 24 7z"/><path d="M19 29a5 5 0 0 0 4 5"/></g></symbol>
+    <symbol id="i-flor" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="3.6"/><g id="petala"><ellipse cx="24" cy="12.5" rx="3" ry="7"/></g><use href="#petala" transform="rotate(45 24 24)"/><use href="#petala" transform="rotate(90 24 24)"/><use href="#petala" transform="rotate(135 24 24)"/><use href="#petala" transform="rotate(180 24 24)"/><use href="#petala" transform="rotate(225 24 24)"/><use href="#petala" transform="rotate(270 24 24)"/><use href="#petala" transform="rotate(315 24 24)"/></g></symbol>
+    <symbol id="i-mao" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 33l7-4.5c2-1.3 3.6-1.5 6-1.5h7a2.5 2.5 0 0 1 0 5h-6"/><path d="M28 32l7.5-4a2.6 2.6 0 0 1 3 4.2L29 39c-1.5 1-3 1.4-5 1.4H8"/><path d="M27 21.5c-2.4-2.2-2.4-5 0-8 2.4 3 2.4 5.8 0 8z"/></g></symbol>
+    <symbol id="i-sol" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="24" cy="24" r="7"/><path d="M24 8v4M24 36v4M8 24h4M36 24h4M12.7 12.7l2.8 2.8M32.5 32.5l2.8 2.8M12.7 35.3l2.8-2.8M32.5 15.5l2.8-2.8"/></g></symbol>
+    <symbol id="i-moldura" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15V9h6M33 9h6v6M39 33v6h-6M15 39H9v-6"/><circle cx="24" cy="24" r="6"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="capa" id="inicio">
+  <div class="miolo">
+    <div class="capa-grade">
+      <div class="capa-texto">
+        <h1>Manual de marca</h1>
+        <img class="capa-logo" src="logo/logo-principal.svg" alt="Logo babiessencia: o nome em letras finas, do vinho ao cobre, com um ramo de folhas entre dois fios">
+        <p class="capa-sub">Velas, aromas e presentes feitos à mão, um detalhe de cada vez.</p>
+        <p class="assinatura capa-assina">com amor, babi</p>
+        <div class="capa-meta">
+          <span class="rotulo">@babiessencia</span>
+          <span class="rotulo">Cocal · Santa Catarina</span>
+          <span class="rotulo">Versão 1 · novembro de 2026</span>
+        </div>
+      </div>
+      <div class="polaroides" aria-hidden="true">
+        <figure class="polaroide"><img src="img/lembrancinhas-organza.jpg" alt=""><figcaption>lembrancinhas</figcaption></figure>
+        <figure class="polaroide"><img src="img/vela-acesa-cima.jpg" alt=""><figcaption>chama acesa</figcaption></figure>
+        <figure class="polaroide"><img src="img/conjunto-lambri.jpg" alt=""><figcaption>feito à mão</figcaption></figure>
+      </div>
+    </div>
+
+    <nav class="indice" aria-label="Capítulos">
+      <a href="#essencia"><span>01</span>Essência</a>
+      <a href="#logo"><span>02</span>Logo</a>
+      <a href="#cores"><span>03</span>Cores</a>
+      <a href="#tipografia"><span>04</span>Tipografia</a>
+      <a href="#elementos"><span>05</span>Elementos</a>
+      <a href="#fotografia"><span>06</span>Fotografia</a>
+      <a href="#voz"><span>07</span>Tom de voz</a>
+      <a href="#instagram"><span>08</span>Instagram</a>
+      <a href="#embalagem"><span>09</span>Embalagem</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="partida" aria-labelledby="t-partida">
+    <div class="miolo partida-grade">
+      <div>
+        <p class="rotulo">Ponto de partida</p>
+        <h2 id="t-partida" style="margin-top:10px">O que o perfil já mostra</h2>
+        <p class="texto-suave" style="margin-top:14px;font-size:.92rem">Este manual organiza o que a Babi Essência já faz bem no Instagram e acerta os pontos que ainda variam de um post para outro.</p>
+        <div class="miniaturas">
+          <img src="img/grade-cera-gel.jpg" alt="Post Vela Cera e Gel, com fundo vermelho e papel creme">
+          <img src="img/grade-apresentacao.jpg" alt="Post de apresentação Babi Essência, em creme e rosa">
+        </div>
+      </div>
+      <div>
+        <h3>Já funciona</h3>
+        <ul class="lista-traco">
+          <li><strong>Logo delicado</strong>, com cor própria: o nome passa do vinho ao cobre.</li>
+          <li><strong>Um cenário fixo</strong>: lambri branco e mesa de madeira. Quem segue já reconhece.</li>
+          <li><strong>Tag kraft</strong> “com muito carinho para você!” e rolha de cortiça nas embalagens.</li>
+          <li><strong>Capas de destaque</strong> Produção e Velas, em creme com ilustração de traço fino.</li>
+          <li><strong>Legendas curtas e carinhosas</strong>, com a assinatura “com amor, babi 🤍”.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>O manual ajusta</h3>
+        <ul class="lista-traco">
+          <li>Os <strong>dois posts de design</strong> seguem estilos diferentes (vermelho intenso e creme rosado). A partir daqui, os dois se encontram no vinho e no creme do logo.</li>
+          <li>O destaque <strong>clientes</strong> usa uma foto escura e sai do padrão das outras capas.</li>
+          <li>Fotos feitas à noite deixam a cera <strong>acinzentada</strong>.</li>
+          <li>Na <strong>foto de perfil</strong>, os fios do logo ocupam espaço e o nome fica pequeno.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 ESSÊNCIA -->
+  <section class="capitulo" id="essencia" aria-labelledby="t-essencia">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 01</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-essencia">Essência</h2>
+        <p class="cap-intro">A Babi Essência é uma marca de velas e presentes artesanais. Cada peça é feita à mão pela Babi, em pequenas levas, para ser dada a alguém ou para deixar a casa mais acolhedora.</p>
+      </div>
+
+      <div class="bloco">
+        <h3>Quatro pilares</h3>
+        <div class="pilares">
+          <div class="pilar"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mao"/></svg><h4>Feito à mão</h4><p>Cada vela é derramada, perfumada e embalada pela Babi. Nada sai de uma linha de produção.</p></div>
+          <div class="pilar"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-coracao"/></svg><h4>Afeto</h4><p>O produto é um carinho em forma de vela. A marca fala de quem dá e de quem recebe.</p></div>
+          <div class="pilar"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-flor"/></svg><h4>Delicadeza</h4><p>Traço fino, cores suaves, organza, flor de cera. Nada grita.</p></div>
+          <div class="pilar"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-gota"/></svg><h4>Propósito</h4><p>Aroma e luz para marcar momentos: um presente, uma lembrança, um fim de dia tranquilo.</p></div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Personalidade</h3>
+        <div class="e-nao">
+          <div><b>Acolhedora</b><i>e não</i><span>melosa</span></div>
+          <div><b>Delicada</b><i>e não</i><span>frágil ou sem graça</span></div>
+          <div><b>Artesanal</b><i>e não</i><span>amadora</span></div>
+          <div><b>Próxima</b><i>e não</i><span>íntima demais</span></div>
+          <div><b>Romântica</b><i>e não</i><span>infantil</span></div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>O que a marca faz</h3>
+        <p class="texto-suave">Linhas que aparecem nos posts até agora.</p>
+        <div class="produtos">
+          <div class="produto"><img src="img/mini-vela-acesa.jpg" alt="Mini vela em pote de vidro, acesa, na palma da mão"><h4>Velas aromáticas</h4><p>Em pote de vidro com tampa de cortiça. Essências como coco e baunilha.</p></div>
+          <div class="produto"><img src="img/flor-vaso.jpg" alt="Vela em forma de margarida dentro de um vaso octogonal de cimento"><h4>Velas decorativas</h4><p>Flor de cera em vaso de cimento, para enfeitar e perfumar.</p></div>
+          <div class="produto"><img src="img/grade-cera-gel.jpg" alt="Arte do post Vela Cera e Gel"><h4>Vela Cera &amp; Gel</h4><p>Metade cera colorida, metade gel com brilho.</p></div>
+          <div class="produto"><img src="img/lembrancinhas-organza.jpg" alt="Mini velas em saquinhos de organza com tag kraft"><h4>Lembrancinhas e kits</h4><p>Mini velas em organza com tag kraft, para festas e presentes.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifesto" aria-label="Manifesto">
+    <div class="miolo">
+      <img class="marca" src="logo/logo-creme.svg" alt="babiessencia">
+      <p class="slogan">Velas, aromas e presentes que transformam momentos</p>
+      <div class="divisor"><img src="logo/simbolo-ramo-creme.svg" alt=""></div>
+      <blockquote>“Uma marca criada para acolher com perfume, delicadeza e propósito. Aqui, cada detalhe é pensado para encantar, de velas artesanais a kits especiais e lembranças cheias de afeto.”</blockquote>
+      <p class="rotulo">Texto da própria marca, do post de apresentação</p>
+    </div>
+  </section>
+
+  <!-- 02 LOGO -->
+  <section class="capitulo" id="logo" aria-labelledby="t-logo">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 02</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-logo">Logo</h2>
+        <p class="cap-intro">O logo é o nome escrito em letras finas e altas, com um ramo de folhas entre dois fios. A cor muda no meio da palavra: “babi” em vinho, “encia” em cobre, como uma vela que esquenta.</p>
+      </div>
+
+      <div class="bloco">
+        <div class="palco"><img src="logo/logo-principal.svg" alt="Logo principal babiessencia em cores"></div>
+        <div class="anatomia">
+          <div><b>Ramo</b><span>O símbolo da marca. Folhas em vinho e cobre. Pode aparecer sozinho.</span></div>
+          <div><b>Nome</b><span>Letras finas e de alto contraste, sempre em minúsculas. Degradê do vinho ao cobre no “ss”.</span></div>
+          <div><b>Fios</b><span>Duas linhas finas em rosé que emolduram o nome. Saem na versão para espaços pequenos.</span></div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Versões</h3>
+        <div class="versoes">
+          <div class="versao"><div class="fundo f-branco"><img src="logo/logo-principal.svg" alt="Versão principal"></div><h4>Principal</h4><p>Fundos claros: branco, creme, papel. É a primeira escolha.</p></div>
+          <div class="versao"><div class="fundo f-vinho"><img src="logo/logo-creme.svg" alt="Versão creme sobre vinho"></div><h4>Negativa</h4><p>Creme sobre vinho ou sobre fotos escuras. Os fios ficam mais leves.</p></div>
+          <div class="versao"><div class="fundo f-papel"><img src="logo/logo-vinho.svg" alt="Versão em uma cor, vinho"></div><h4>Uma cor</h4><p>Carimbo, gravação, etiqueta kraft, impressão em uma cor.</p></div>
+          <div class="versao"><div class="fundo f-creme"><img src="logo/logo-sem-fios.svg" alt="Versão sem fios"></div><h4>Sem fios</h4><p>Foto de perfil, selos e espaços pequenos ou quadrados.</p></div>
+          <div class="versao"><div class="fundo f-branco"><img src="logo/logo-palavra.svg" alt="Versão só com o nome"></div><h4>Só o nome</h4><p>Faixas estreitas, rodapé de post, assinatura de vídeo.</p></div>
+          <div class="versao"><div class="fundo f-creme simb"><img src="logo/simbolo-ramo.svg" alt="Símbolo do ramo"></div><h4>Símbolo</h4><p>Marca d’água, selo da rolha, ícones e divisores.</p></div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Espaço livre e tamanho mínimo</h3>
+        <div class="protecao-grade">
+          <div class="protecao">
+            <div class="area"><img src="logo/logo-principal.svg" alt="Logo com a área de proteção marcada"></div>
+            <span class="x t">x</span><span class="x l">x</span><span class="x r">x</span><span class="x b">x</span>
+          </div>
+          <div class="minimos">
+            <p style="font-size:.92rem"><b style="font-weight:600">x</b> é a altura da letra “a” do logo. Deixe esse espaço livre em volta, sem texto, borda ou corte da foto.</p>
+            <div class="minimo"><div class="amostra"><img src="logo/logo-principal.svg" alt="" style="width:110px"></div><div><b>Principal</b><span>mínimo 140 px · 30 mm</span></div></div>
+            <div class="minimo"><div class="amostra"><img src="logo/logo-sem-fios.svg" alt="" style="width:76px"></div><div><b>Sem fios / só o nome</b><span>mínimo 90 px · 20 mm</span></div></div>
+            <div class="minimo"><div class="amostra"><img src="logo/simbolo-ramo.svg" alt="" style="width:26px"></div><div><b>Símbolo</b><span>mínimo 24 px · 6 mm</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Foto de perfil</h3>
+        <p>No círculo do Instagram os fios encolhem o nome. Use a versão sem fios, ocupando cerca de 80% da largura, sobre fundo creme.</p>
+        <div class="avatar-comp">
+          <figure><div class="avatar"><img src="logo/logo-principal.svg" alt="" style="width:74%"></div><figcaption><b>Hoje</b>Logo completo, nome pequeno</figcaption></figure>
+          <figure><div class="avatar novo"><img src="logo/logo-sem-fios.svg" alt=""></div><figcaption><b>Proposta</b>Sem fios, nome maior</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>O que não fazer</h3>
+        <div class="erros">
+          <div class="erro e1"><div class="fundo"><img src="logo/logo-principal.svg" alt=""></div><p>Esticar ou achatar</p></div>
+          <div class="erro e2"><div class="fundo"><img src="logo/logo-principal.svg" alt=""></div><p>Trocar as cores</p></div>
+          <div class="erro e3"><div class="fundo"><img src="logo/logo-principal.svg" alt=""></div><p>Aplicar sombra, brilho ou contorno</p></div>
+          <div class="erro e4"><div class="fundo"><img src="logo/logo-principal.svg" alt=""></div><p>Girar ou inclinar</p></div>
+          <div class="erro e5"><div class="fundo"><img src="logo/logo-principal.svg" alt=""></div><p>Colocar sobre foto cheia de detalhes</p></div>
+          <div class="erro e6"><div class="fundo"><span>babiessencia</span></div><p>Reescrever o nome com outra fonte</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 CORES -->
+  <section class="capitulo" id="cores" aria-labelledby="t-cores">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 03</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-cores">Cores</h2>
+        <p class="cap-intro">As três cores principais saem do logo e das capas de destaque. As de apoio vêm dos materiais que a Babi já usa: papel, kraft e o fio rosé.</p>
+      </div>
+
+      <div class="bloco">
+        <h3>Principais</h3>
+        <div class="paleta">
+          <div class="cor">
+            <div class="chip f-vinho" style="color:var(--creme)"><small>Principal</small><span class="assinatura">babi</span></div>
+            <div class="dados"><h4>Vinho Babi</h4>
+              <dl><dt>HEX</dt><dd>#561A1E</dd><dt>RGB</dt><dd>86 · 26 · 30</dd><dt>CMYK</dt><dd>0 · 70 · 65 · 66</dd></dl>
+              <p>Textos, títulos, fundos de destaque.</p>
+              <button class="copiar" type="button" data-hex="#561A1E" id="copiar-vinho">Copiar HEX</button></div>
+          </div>
+          <div class="cor">
+            <div class="chip f-cobre" style="color:var(--creme)"><small>Principal</small><span class="assinatura">encia</span></div>
+            <div class="dados"><h4>Cobre Essência</h4>
+              <dl><dt>HEX</dt><dd>#A05C4A</dd><dt>RGB</dt><dd>160 · 92 · 74</dd><dt>CMYK</dt><dd>0 · 42 · 54 · 37</dd></dl>
+              <p>Ícones, palavras em destaque, detalhes.</p>
+              <button class="copiar" type="button" data-hex="#A05C4A" id="copiar-cobre">Copiar HEX</button></div>
+          </div>
+          <div class="cor">
+            <div class="chip f-creme" style="color:var(--vinho);border-bottom:1px solid var(--fio)"><small>Principal</small><span class="assinatura">vela</span></div>
+            <div class="dados"><h4>Creme Vela</h4>
+              <dl><dt>HEX</dt><dd>#F8EFE2</dd><dt>RGB</dt><dd>248 · 239 · 226</dd><dt>CMYK</dt><dd>0 · 4 · 9 · 3</dd></dl>
+              <p>Fundo padrão de posts, capas e cartões.</p>
+              <button class="copiar" type="button" data-hex="#F8EFE2" id="copiar-creme">Copiar HEX</button></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Apoio</h3>
+        <div class="paleta apoio">
+          <div class="cor">
+            <div class="chip f-papel"><small>Apoio</small></div>
+            <div class="dados"><h4>Papel</h4>
+              <dl><dt>HEX</dt><dd>#E6D8B7</dd><dt>RGB</dt><dd>230 · 216 · 183</dd><dt>CMYK</dt><dd>0 · 6 · 20 · 10</dd></dl>
+              <p>Fundos de texto, papel antigo, cartões.</p>
+              <button class="copiar" type="button" data-hex="#E6D8B7" id="copiar-papel">Copiar HEX</button></div>
+          </div>
+          <div class="cor">
+            <div class="chip f-kraft" style="color:var(--branco-cera)"><small>Apoio</small></div>
+            <div class="dados"><h4>Kraft</h4>
+              <dl><dt>HEX</dt><dd>#A68B6B</dd><dt>RGB</dt><dd>166 · 139 · 107</dd><dt>CMYK</dt><dd>0 · 16 · 36 · 35</dd></dl>
+              <p>Tags, etiquetas, preços. Texto sobre ele só em vinho.</p>
+              <button class="copiar" type="button" data-hex="#A68B6B" id="copiar-kraft">Copiar HEX</button></div>
+          </div>
+          <div class="cor">
+            <div class="chip" style="background:var(--fio)"><small>Apoio</small></div>
+            <div class="dados"><h4>Rosé Fio</h4>
+              <dl><dt>HEX</dt><dd>#BDA9A6</dd><dt>RGB</dt><dd>189 · 169 · 166</dd><dt>CMYK</dt><dd>0 · 11 · 12 · 26</dd></dl>
+              <p>Só para fios, bordas e divisores. Nunca para texto.</p>
+              <button class="copiar" type="button" data-hex="#BDA9A6" id="copiar-fio">Copiar HEX</button></div>
+          </div>
+        </div>
+        <p class="aviso">Os valores em CMYK são uma conversão aproximada. Para etiqueta, tag ou cartão impresso, peça uma prova de cor à gráfica antes de rodar a tiragem.</p>
+      </div>
+
+      <div class="bloco">
+        <h3>Quanto de cada cor</h3>
+        <div class="proporcao" role="img" aria-label="Proporção: creme 55%, vinho 20%, cobre 10%, papel e kraft 10%, rosé 5%">
+          <div class="f-creme" style="flex:55;color:var(--vinho)">Creme 55%</div>
+          <div class="f-vinho" style="flex:20;color:var(--creme)">Vinho 20%</div>
+          <div class="f-cobre" style="flex:10;color:var(--creme)">Cobre 10%</div>
+          <div class="f-papel" style="flex:6;color:var(--vinho)">Papel</div>
+          <div class="f-kraft" style="flex:4"></div>
+          <div style="flex:5;background:var(--fio)"></div>
+        </div>
+        <p class="legenda-prop">Creme 55% · Vinho 20% · Cobre 10% · Papel e kraft 10% · Rosé 5%. O creme domina, o vinho dá peso e o cobre aparece pouco, como um brilho. O vermelho do post Cera &amp; Gel é da mesma família do vinho: quando precisar de um fundo escuro, use o Vinho Babi.</p>
+      </div>
+
+      <div class="bloco">
+        <h3>Combinações de texto</h3>
+        <div class="combos">
+          <div class="combo f-creme" style="color:var(--vinho)"><b>Vinho no creme</b><span>Qualquer tamanho · contraste 11,8</span></div>
+          <div class="combo f-vinho" style="color:var(--creme)"><b>Creme no vinho</b><span>Qualquer tamanho · contraste 11,8</span></div>
+          <div class="combo f-creme" style="color:var(--cobre)"><b>Cobre no creme</b><span style="color:var(--vinho)">Só títulos a partir de 24 px · 4,5</span></div>
+          <div class="combo f-kraft" style="color:var(--vinho)"><b>Vinho no kraft</b><span>Só textos grandes, como na tag · 4,2</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 TIPOGRAFIA -->
+  <section class="capitulo" id="tipografia" aria-labelledby="t-tipo">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 04</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-tipo">Tipografia</h2>
+        <p class="cap-intro">Três fontes, cada uma com um papel. Todas são gratuitas no Google Fonts e já estão no Canva. O nome do logo é desenho próprio: use sempre o arquivo do logo, nunca a fonte.</p>
+      </div>
+
+      <div class="fontes">
+        <div class="fonte">
+          <div class="fonte-info"><p class="rotulo">Títulos</p><h4>Cormorant Garamond</h4><p>Médio e Semibold. Nome de produto, chamadas, frases curtas. Em caixa alta, abra o espaçamento entre letras.</p></div>
+          <div class="fonte-amostra am-titulo">Vela de cera<small>Feita à mão</small></div>
+        </div>
+        <div class="fonte">
+          <div class="fonte-info"><p class="rotulo">Detalhe manuscrito</p><h4>Pinyon Script</h4><p>Uma ou duas palavras por peça, como um toque à mão. Nunca em frase longa ou em texto pequeno.</p></div>
+          <div class="fonte-amostra am-script">com carinho</div>
+        </div>
+        <div class="fonte">
+          <div class="fonte-info"><p class="rotulo">Texto</p><h4>Montserrat</h4><p>Light e Regular. Descrições, preços, informações de encomenda, legendas nas artes.</p></div>
+          <div class="fonte-amostra am-texto">Metade cera colorida, metade gel com brilho. Cada vela sai um pouco diferente da outra.<span>VELA CERA &amp; GEL · 120 G · AROMA COCO</span></div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Hierarquia num post</h3>
+        <div class="hierarquia-grade">
+          <div class="cartaz" role="img" aria-label="Exemplo de post: Vela Cera e Gel, em papel creme">
+            <span class="c1">Vela</span>
+            <span class="c2">Cera &amp;</span>
+            <span class="c3">gel</span>
+            <span class="c4">Metade cera colorida, metade gel colorido. Muito brilho, textura e personalidade em cada detalhe.</span>
+            <img class="c5" src="logo/logo-palavra.svg" alt="">
+            <span class="c6">Encomendas no direct</span>
+          </div>
+          <div class="tabela-rolagem">
+            <table class="escala">
+              <thead><tr><th>Papel</th><th>Fonte</th><th>Tamanho no post de 1080 px</th></tr></thead>
+              <tbody>
+                <tr><td>Título</td><td>Cormorant Garamond Médio</td><td>110–160 px</td></tr>
+                <tr><td>Chamada curta</td><td>Cormorant Garamond, caixa alta, espaço 300</td><td>40–56 px</td></tr>
+                <tr><td>Palavra à mão</td><td>Pinyon Script</td><td>120–180 px</td></tr>
+                <tr><td>Texto</td><td>Montserrat Regular</td><td>34–40 px</td></tr>
+                <tr><td>Rodapé e preço</td><td>Montserrat Médio, caixa alta, espaço 200</td><td>26–30 px</td></tr>
+              </tbody>
+            </table>
+            <p class="texto-suave" style="font-size:.86rem;margin-top:14px">Nos Stories, use os mesmos tamanhos. Abaixo de 26 px o texto some na tela do celular.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 ELEMENTOS -->
+  <section class="capitulo" id="elementos" aria-labelledby="t-elem">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 05</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-elem">Elementos gráficos</h2>
+        <p class="cap-intro">Pequenos recursos que repetem o que existe na bancada da Babi: papel, barbante, kraft, flor. Use dois ou três por peça, não todos.</p>
+      </div>
+      <div class="elementos">
+        <div class="elemento"><div class="vitrine"><div class="divisor v-fio"><img src="logo/simbolo-ramo.svg" alt=""></div></div><h4>Fio com ramo</h4><p>Vem do logo. Separa título e texto, abre seções, fecha a legenda de uma arte.</p></div>
+        <div class="elemento"><div class="vitrine v-ramo"><img src="logo/simbolo-ramo.svg" alt=""></div><h4>Ramo sozinho</h4><p>Assinatura no canto das artes, marca d’água em fotos, selo da rolha.</p></div>
+        <div class="elemento"><div class="vitrine f-creme"><div class="papel-picotado">Vela</div></div><h4>Papel picotado</h4><p>O papel com borda recortada do post Cera &amp; Gel. Bom para destacar nome de produto.</p></div>
+        <div class="elemento"><div class="vitrine f-papel"><div class="tag-mini"><span>carinho</span></div></div><h4>Tag kraft</h4><p>Repete a etiqueta real das lembrancinhas. Para preço, aroma ou nome.</p></div>
+        <div class="elemento"><div class="vitrine"><div class="v-icones"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-vela"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-pote"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-presente"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-coracao"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-flor"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-gota"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mensagem"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mao"/></svg></div></div><h4>Ícones de traço fino</h4><p>Mesmo traço das capas de destaque: linha fina, cantos redondos, em cobre.</p></div>
+        <div class="elemento"><div class="vitrine"><div class="texturas"><div class="tx-kraft">Kraft</div><div class="tx-madeira">Madeira</div><div class="tx-organza">Organza</div></div></div><h4>Texturas</h4><p>Kraft, madeira, organza, cortiça e papel de algodão. Use de fundo com pouca opacidade.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 FOTOGRAFIA -->
+  <section class="capitulo" id="fotografia" aria-labelledby="t-foto">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 06</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-foto">Fotografia</h2>
+        <p class="cap-intro">A marca já tem um estúdio: o lambri branco com a mesa de madeira. Mantenha esse cenário. Ele deixa o perfil reconhecível sem precisar de nenhum texto.</p>
+      </div>
+
+      <div class="bloco">
+        <div class="fotos">
+          <figure class="foto grande"><img src="img/conjunto-lambri.jpg" alt="Duas velas em potes de vidro e uma flor de cera em vaso de cimento, sobre madeira, com lambri branco ao fundo"><figcaption><b>O cenário da marca</b>Lambri branco ao fundo, madeira embaixo, produtos agrupados em alturas diferentes.</figcaption></figure>
+          <figure class="foto"><img src="img/tag-carinho.jpg" alt="Mão segurando lembrancinha com tag kraft escrita com muito carinho para você"><figcaption><b>Na mão</b>Mostra o tamanho e passa carinho.</figcaption></figure>
+          <figure class="foto"><img src="img/vela-acesa-cima.jpg" alt="Vela laranja acesa vista de cima"><figcaption><b>Chama acesa</b>A vela no momento de uso.</figcaption></figure>
+          <figure class="foto"><img src="img/flor-na-mao.jpg" alt="Vela em forma de margarida na palma da mão"><figcaption><b>Detalhe</b>Perto, com fundo limpo.</figcaption></figure>
+          <figure class="foto"><img src="img/producao-cima.jpg" alt="Vista de cima de dois vasos de cimento com cera e pavio presos por pregadores, ao lado de um frasco de essência de coco"><figcaption><b>Bastidores</b>De cima, mostrando o processo.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Como fotografar</h3>
+        <ul class="regras">
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sol"/></svg><span><b style="font-weight:600">Luz do dia, perto da janela.</b> Luz de lado, sem flash. A cera fica branca e a madeira fica quente.</span></li>
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-moldura"/></svg><span><b style="font-weight:600">Foto na vertical, 4:5.</b> Deixe espaço em cima ou embaixo, caso precise colocar texto.</span></li>
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-vela"/></svg><span><b style="font-weight:600">Pelo menos uma vela acesa por post.</b> A chama é o momento que a marca vende.</span></li>
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mao"/></svg><span><b style="font-weight:600">Mão sempre com a mesma pegada.</b> Palma aberta, produto no centro, unhas discretas.</span></li>
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-presente"/></svg><span><b style="font-weight:600">Mostre a embalagem.</b> Organza, tag kraft e rolha são parte do produto.</span></li>
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-flor"/></svg><span><b style="font-weight:600">Um objeto de apoio no máximo.</b> Um ramo seco, uma flor, um frasco de essência.</span></li>
+        </ul>
+      </div>
+
+      <div class="bloco">
+        <h3>Cuidados</h3>
+        <div class="cuidados">
+          <div class="cuidado"><img src="img/producao-pregadores.jpg" alt="Velas em produção com fio de eletrônico e caneca ao fundo"><div><h4>Limpe o fundo antes do clique</h4><p>Fios, tomadas, difusor e canecas com estampa de outras marcas tiram a atenção da vela. Nos bastidores eles podem aparecer, mas dê preferência a um canto arrumado.</p></div></div>
+          <div class="cuidado"><img src="img/mini-vela-luz-fraca.jpg" alt="Mini vela com rolha fotografada com pouca luz, em tom acinzentado"><div><h4>Pouca luz deixa a cera cinza</h4><p>À noite, com a luz do teto, o branco da cera vira cinza. Fotografe de dia ou, à noite, só com a vela acesa e o resto escuro.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 TOM DE VOZ -->
+  <section class="capitulo" id="voz" aria-labelledby="t-voz">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 07</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-voz">Tom de voz</h2>
+        <p class="cap-intro">A Babi fala em primeira pessoa, como quem entrega um presente: perto, com carinho e sem pressa. Os exemplos “assim” abaixo vêm das legendas que ela já escreveu.</p>
+      </div>
+
+      <div class="bloco">
+        <div class="tracos">
+          <div class="traco"><h4>Carinhosa</h4><p>Fala de quem vai receber, não só do produto.</p>
+            <div class="par"><div class="sim"><i>Assim</i><span>“com muito carinho para você!”</span></div><div class="nao"><i>Evite</i><span>“Produto de alta qualidade e ótimo custo-benefício.”</span></div></div></div>
+          <div class="traco"><h4>Próxima</h4><p>Pergunta, convida, conversa. Trata por “você”.</p>
+            <div class="par"><div class="sim"><i>Assim</i><span>“Já encomendou a sua? 🤍”</span></div><div class="nao"><i>Evite</i><span>“ADQUIRA JÁ O SEU!!!”</span></div></div></div>
+          <div class="traco"><h4>Simples</h4><p>Frases curtas, palavras do dia a dia.</p>
+            <div class="par"><div class="sim"><i>Assim</i><span>“Sabe aquela vela que tem um charme só dela?”</span></div><div class="nao"><i>Evite</i><span>“Composição bifásica com acabamento cintilante.”</span></div></div></div>
+          <div class="traco"><h4>Verdadeira</h4><p>Mostra a produção, os testes, o tempo de cada peça.</p>
+            <div class="par"><div class="sim"><i>Assim</i><span>“produções desse mês ✨ alguns testes 😍”</span></div><div class="nao"><i>Evite</i><span>Post só com preço, sem história.</span></div></div></div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Como montar uma legenda</h3>
+        <div class="legenda-grade">
+          <ol class="passos">
+            <li><div><b>Abra com uma pergunta ou um momento</b><span>“Sabe aquela vela que tem um charme só dela?”</span></div></li>
+            <li><div><b>Conte o detalhe que só essa peça tem</b><span>Material, aroma, cor, quanto tempo levou.</span></div></li>
+            <li><div><b>Convide</b><span>Para encomendar, presentear ou comentar.</span></div></li>
+            <li><div><b>Assine</b><span>“com amor, babi 🤍”</span></div></li>
+            <li><div><b>Hashtags no fim, de 5 a 8</b><span>Sempre com #babiessencia.</span></div></li>
+          </ol>
+          <div class="celular" aria-label="Exemplo de legenda no Instagram">
+            <div class="topo"><span class="av"><img src="logo/logo-sem-fios.svg" alt=""></span>babiessencia</div>
+            <div class="img" style="background-image:url('img/grade-cera-gel.jpg')" role="img" aria-label="Post Vela Cera e Gel"></div>
+            <p class="leg"><b>babiessencia</b> Sabe aquela vela que tem um charme só dela? ✨<br><br>Essa é a Vela Cera &amp; Gel: metade cera colorida, metade gel com brilho. Como é feita à mão, cada uma sai um pouquinho diferente da outra.<br><br>Quer uma para você ou para presentear? Me chama no direct 🤍<br><br>com amor, babi<br><br><span class="tags">#babiessencia #velasartesanais #feitoamao #velaaromatica #presentecomafeto</span></p>
+          </div>
+        </div>
+        <p class="aviso">A legenda acima é um exemplo escrito para este manual, partindo da frase de abertura que a Babi já usou.</p>
+      </div>
+
+      <div class="bloco">
+        <h3>Palavras da marca</h3>
+        <div class="palavras"><span>feito à mão</span><span>com carinho</span><span>um detalhe de cada vez</span><span>aroma</span><span>presente</span><span>lembrança</span><span>momento</span><span>encomenda</span><span>com amor, babi</span></div>
+        <p class="texto-suave" style="font-size:.9rem">Evite:</p>
+        <div class="palavras evitar"><span>imperdível</span><span>promoção relâmpago</span><span>últimas unidades!!!</span><span>produto premium</span><span>industrial</span></div>
+      </div>
+
+      <div class="bloco">
+        <h3>Emojis da casa</h3>
+        <p>No máximo três por legenda. O coração branco é a assinatura.</p>
+        <div class="emojis">
+          <div><b>🤍</b><span>assinatura</span></div>
+          <div><b>🕯️</b><span>vela, produção</span></div>
+          <div><b>🌿</b><span>natural, feito à mão</span></div>
+          <div><b>✨</b><span>novidade, brilho</span></div>
+          <div><b>🤎</b><span>tons quentes, kraft</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 INSTAGRAM -->
+  <section class="capitulo" id="instagram" aria-labelledby="t-ig">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 08</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-ig">Instagram</h2>
+        <p class="cap-intro">Medidas, ritmo da grade, capas de destaque e bio. É a base para os próximos posts.</p>
+      </div>
+
+      <div class="bloco">
+        <h3>Formatos</h3>
+        <div class="formatos">
+          <div class="formato"><div class="moldura" style="aspect-ratio:4/5"><div class="seguro" style="inset:0 3.1%">área da grade 3:4</div></div><b>Post no feed</b><span>1080 × 1350 px</span></div>
+          <div class="formato"><div class="moldura" style="aspect-ratio:9/16"><div class="seguro" style="inset:13% 0 17.7%">texto e logo aqui</div></div><b>Stories</b><span>1080 × 1920 px · livre 250 px em cima e 340 px embaixo</span></div>
+          <div class="formato"><div class="moldura" style="aspect-ratio:9/16"><div class="seguro" style="inset:12.5% 0">capa na grade 3:4</div></div><b>Reels</b><span>1080 × 1920 px · capa visível no centro, 1080 × 1440</span></div>
+          <div class="formato"><div class="moldura" style="aspect-ratio:1"><div class="seguro" style="inset:10%;border-radius:50%">logo 80%</div></div><b>Foto de perfil</b><span>1080 × 1080 px · versão sem fios</span></div>
+        </div>
+        <p class="aviso">Na grade do perfil, o Instagram mostra só o centro do post (1012 × 1350 px). Deixe título e logo longe das bordas laterais.</p>
+      </div>
+
+      <div class="bloco">
+        <h3>Ritmo da grade</h3>
+        <div class="perfil-grade">
+          <div class="grade-ig" aria-label="Exemplo de grade com nove posts">
+            <div><img src="img/lembrancinhas-organza.jpg" alt=""></div>
+            <div class="t-frase"><p>com muito<span class="assinatura">carinho</span>para você</p></div>
+            <div><img src="img/vela-acesa-cima.jpg" alt=""></div>
+            <div class="t-produto"><small>Vela</small><b>Cera &amp;</b><span class="assinatura">gel</span><span class="preco">Encomende</span></div>
+            <div><img src="img/flor-na-mao.jpg" alt=""></div>
+            <div class="t-bastidor"><img src="img/producao-potes.jpg" alt=""><p><span>Bastidores</span>1 dia de produção</p></div>
+            <div><img src="img/conjunto-lambri.jpg" alt=""></div>
+            <div class="t-dica"><small>Dica da Babi</small><b>Primeira queima</b><p>Deixe a vela acesa até a cera derreter de borda a borda.</p></div>
+            <div><img src="img/tag-carinho.jpg" alt=""></div>
+          </div>
+          <div class="bloco" style="margin:0">
+            <p>Alterne foto e arte. A grade fica leve e cada arte ganha espaço para respirar.</p>
+            <div class="ritmo">
+              <div><i style="background:var(--creme)"></i><div><b>Foto do produto</b><span>Metade dos posts. Cenário de lambri e madeira.</span></div></div>
+              <div><i style="background:var(--vinho)"></i><div><b>Arte de produto</b><span>Lançamento, nome e detalhes. Fundo vinho ou creme.</span></div></div>
+              <div><i style="background:var(--papel)"></i><div><b>Dica ou frase</b><span>Cuidados com a vela, aromas, frases de carinho.</span></div></div>
+              <div><i style="background:var(--kraft)"></i><div><b>Bastidores</b><span>Produção, testes, embalagem. Melhor em Reels.</span></div></div>
+            </div>
+            <p class="aviso">A grade é uma simulação com as fotos atuais. A dica de primeira queima é um exemplo de conteúdo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Capas de destaque</h3>
+        <p>As capas Produção e Velas já seguem um estilo: creme, traço fino e nome em caixa alta. A capa “clientes” passa para o mesmo estilo, e entram mais três.</p>
+        <div class="destaques" style="margin-bottom:8px">
+          <div class="destaque atual"><div class="bola"><img src="img/destaque-producao.jpg" alt="Capa atual Produção"></div><span>Hoje: Produção</span></div>
+          <div class="destaque atual"><div class="bola"><img src="img/destaque-clientes.jpg" alt="Capa atual clientes, foto escura de vela"></div><span>Hoje: clientes</span></div>
+          <div class="destaque atual"><div class="bola"><img src="img/destaque-velas.jpg" alt="Capa atual Velas"></div><span>Hoje: Velas</span></div>
+        </div>
+        <div class="destaques">
+          <div class="destaque"><div class="bola"><div><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-vela"/></svg><small>Produção</small></div></div><span>Produção</span></div>
+          <div class="destaque"><div class="bola"><div><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-pote"/></svg><small>Velas</small></div></div><span>Velas</span></div>
+          <div class="destaque"><div class="bola"><div><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-coracao"/></svg><small>Clientes</small></div></div><span>Clientes</span></div>
+          <div class="destaque"><div class="bola"><div><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-presente"/></svg><small>Kits</small></div></div><span>Kits</span></div>
+          <div class="destaque"><div class="bola"><div><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-gota"/></svg><small>Aromas</small></div></div><span>Aromas</span></div>
+          <div class="destaque"><div class="bola"><div><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-mensagem"/></svg><small>Encomendas</small></div></div><span>Encomendas</span></div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Bio</h3>
+        <div class="grade-2">
+          <div class="bio">
+            <b>Babi Essência | Vela com amor 🤍</b>
+            <span class="cat">Artesanato</span><br>
+            Velas e presentes artesanais com propósito 🌿<br>
+            Feito à mão, um detalhe de cada vez<br>
+            Encomendas pelo direct · Cocal, SC<br>
+            com amor, babi 🤍🕯️
+          </div>
+          <div class="bloco" style="margin:0;align-content:start">
+            <p>A bio atual já tem a voz certa. A sugestão só acrescenta como encomendar e de onde a marca é, para quem chega pela primeira vez.</p>
+            <p class="texto-suave" style="font-size:.88rem">Confirme a categoria e a cidade antes de publicar. Se a Babi enviar para outras cidades, troque “Cocal, SC” por “Enviamos para todo o Brasil”.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 EMBALAGEM -->
+  <section class="capitulo" id="embalagem" aria-labelledby="t-emb">
+    <div class="miolo">
+      <div class="cap-cabeca">
+        <div class="cap-linha"><span class="etiqueta">Capítulo 09</span><div class="divisor"><img src="logo/simbolo-ramo.svg" alt=""></div></div>
+        <h2 id="t-emb">Embalagem</h2>
+        <p class="cap-intro">A embalagem atual já é a cara da marca: pote de vidro, rolha de cortiça, organza branca e tag kraft. Aqui ela ganha o logo, para a pessoa lembrar de quem recebeu.</p>
+      </div>
+
+      <div class="bloco">
+        <div class="mesa">
+          <figure>
+            <div class="tag"><span class="barbante"></span><span class="barbante b2"></span><span class="furo"></span><p>com muito<span class="assinatura cor-t">Carinho</span>para você!</p></div>
+            <figcaption><b>Tag, frente</b>A frase que a Babi já usa, agora nas fontes da marca.</figcaption>
+          </figure>
+          <figure>
+            <div class="tag verso"><span class="furo"></span><div><img src="logo/logo-vinho.svg" alt="" style="margin:0 auto"><small>@babiessencia</small><span class="linha">Aroma:</span></div></div>
+            <figcaption><b>Tag, verso</b>Logo em uma cor, o @ e um espaço para escrever o aroma à mão.</figcaption>
+          </figure>
+          <figure>
+            <div class="selo">
+              <svg viewBox="0 0 200 200" role="img" aria-label="Selo redondo para a rolha">
+                <defs><path id="circ" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs>
+                <circle cx="100" cy="100" r="96" fill="#F8EFE2"/>
+                <circle cx="100" cy="100" r="88" fill="none" stroke="#BDA9A6" stroke-width="1"/>
+                <circle cx="100" cy="100" r="52" fill="none" stroke="#BDA9A6" stroke-width="1"/>
+                <text font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="3.6" fill="#561A1E"><textPath href="#circ" startOffset="0">FEITO À MÃO · COM AMOR · BABIESSENCIA ·</textPath></text>
+                <image href="logo/simbolo-ramo.svg" x="72" y="68" width="56" height="56"/>
+              </svg>
+            </div>
+            <figcaption><b>Selo da rolha</b>Adesivo redondo para a tampa de cortiça.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <div class="grade-2" style="align-items:center">
+          <div style="display:grid;place-items:center;padding:24px;background:var(--papel)">
+            <div class="cartao"><p>Obrigada por escolher algo feito à mão. Que essa luz deixe o seu dia mais leve.</p><span class="assinatura">com amor, babi</span></div>
+          </div>
+          <div class="bloco" style="margin:0">
+            <h3>Cartão de agradecimento</h3>
+            <p>Vai dentro de cada pedido, escrito à mão quando der. Frente com a frase, verso com o logo e o @.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bloco">
+        <h3>Medidas para a gráfica</h3>
+        <div class="medidas">
+          <div>Tag kraft quadrada<span>5 × 5 cm · furo de 4 mm</span></div>
+          <div>Selo da rolha<span>3 cm de diâmetro</span></div>
+          <div>Cartão de agradecimento<span>9 × 5 cm</span></div>
+          <div>Papel da tag<span>kraft 240 g a 300 g</span></div>
+          <div>Impressão da tag<span>1 cor, Vinho Babi</span></div>
+          <div>Margem de segurança<span>3 mm em cada lado</span></div>
+        </div>
+        <p class="aviso">Confira o diâmetro da rolha antes de mandar imprimir o selo. As medidas acima são um ponto de partida para os potes que aparecem nas fotos.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <div style="display:grid;gap:18px">
+      <img src="logo/logo-sem-fios-creme.svg" alt="babiessencia">
+      <p class="assinatura" style="font-size:2rem;color:var(--creme)">com amor, babi</p>
+    </div>
+    <div>
+      <p class="rotulo">Arquivos do logo</p>
+      <ul class="arquivos">
+        <li><code>logo/logo-principal.svg</code> colorido, com fios</li>
+        <li><code>logo/logo-sem-fios.svg</code> perfil e selos</li>
+        <li><code>logo/logo-vinho.svg</code> e <code>logo-creme.svg</code> uma cor</li>
+        <li><code>logo/logo-palavra.svg</code> só o nome</li>
+        <li><code>logo/simbolo-ramo.svg</code> só o ramo</li>
+      </ul>
+      <p style="margin-top:16px">Os vetores foram redesenhados a partir da foto de perfil. Se existir o arquivo original do logo, ele substitui estes.</p>
+      <p style="margin-top:10px">Manual de marca Babi Essência · versão 1 · novembro de 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.copiar').forEach(function (botao) {
+  botao.addEventListener('click', function () {
+    var hex = botao.getAttribute('data-hex');
+    var feito = function () {
+      botao.textContent = 'Copiado';
+      setTimeout(function () { botao.textContent = 'Copiar HEX'; }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(hex).then(feito, function () { botao.textContent = hex; });
+    } else {
+      botao.textContent = hex;
+    }
+  });
+});
+</script>
