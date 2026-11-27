@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Post de Natal · Babi Essência</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@400;500;600&family=Pinyon+Script&display=swap">
+<style>
+/* Post de feed 1080 x 1350 (4:5). Conteúdo dentro da faixa central de 1012 px que aparece na grade. */
+:root {
+  --vinho: #561A1E;
+  --cobre: #A05C4A;
+  --creme: #F8EFE2;
+  --papel: #E6D8B7;
+  --kraft: #A68B6B;
+  --branco-cera: #FFFCF7;
+  --f-titulo: "Cormorant Garamond", Garamond, "Times New Roman", serif;
+  --f-texto: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --f-assinatura: "Pinyon Script", "Snell Roundhand", cursive;
+}
+html, body { margin: 0; background: #2a2a2a; }
+.post {
+  position: relative; width: 1080px; height: 1350px; overflow: hidden;
+  color: var(--creme); font-family: var(--f-texto);
+  background:
+    radial-gradient(60% 42% at 50% 50%, rgba(160, 92, 74, .28), transparent 70%),
+    radial-gradient(120% 90% at 50% 45%, #63202A 0%, var(--vinho) 48%, #3F1015 100%);
+}
+/* grão de papel bem leve */
+.post::before {
+  content: ""; position: absolute; inset: 0; opacity: .07; pointer-events: none;
+  background-image: radial-gradient(rgba(248, 239, 226, .9) .6px, transparent .9px);
+  background-size: 4px 4px;
+}
+.moldura { position: absolute; inset: 40px; border: 1.5px solid rgba(230, 216, 183, .32); pointer-events: none; }
+
+.rotulo {
+  position: absolute; top: 96px; left: 0; right: 0; text-align: center;
+  font: 500 23px/1 var(--f-texto); letter-spacing: .34em; text-transform: uppercase; color: var(--papel);
+}
+.fio { position: absolute; top: 140px; left: 50%; width: 360px; margin-left: -180px; display: flex; align-items: center; gap: 16px; }
+.fio::before, .fio::after { content: ""; flex: 1; height: 1.5px; background: rgba(230, 216, 183, .45); }
+.fio img { width: 46px; }
+
+.titulo { position: absolute; top: 166px; left: 0; right: 0; text-align: center; }
+.titulo .t1 { display: block; font: 500 168px/1 var(--f-titulo); letter-spacing: -.01em; }
+.titulo .t2 { display: block; font: 400 128px/1 var(--f-assinatura); color: var(--papel); margin: -36px 0 0 230px; }
+
+.foto {
+  position: absolute; background: var(--branco-cera); padding: 18px 18px 70px;
+  box-shadow: 0 2px 4px rgba(20, 4, 6, .25), 0 22px 44px rgba(20, 4, 6, .45);
+}
+.foto img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.foto span { position: absolute; left: 0; right: 0; bottom: 16px; text-align: center; font: 400 42px/1 var(--f-assinatura); color: var(--vinho); }
+.f1 { left: 136px; top: 472px; width: 424px; transform: rotate(-4deg); z-index: 2; }
+.f1 img { object-position: 50% 60%; }
+.f2 { left: 534px; top: 456px; width: 388px; transform: rotate(4.5deg); z-index: 1; }
+
+.brilho { position: absolute; color: var(--papel); }
+.brilho svg { display: block; width: 100%; height: 100%; }
+
+.texto {
+  position: absolute; top: 1034px; left: 0; right: 0; text-align: center;
+  font: 400 33px/1.45 var(--f-texto); color: var(--creme);
+}
+.cta {
+  position: absolute; top: 1136px; left: 50%; transform: translateX(-50%);
+  background: var(--kraft); color: var(--vinho);
+  font: 600 22px/1 var(--f-texto); letter-spacing: .2em; text-transform: uppercase; white-space: nowrap;
+  padding: 16px 30px 16px 46px; clip-path: polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 50%);
+}
+.cta::before { content: ""; position: absolute; left: 20px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: var(--vinho); opacity: .55; }
+.logo { position: absolute; bottom: 72px; left: 50%; width: 212px; margin-left: -106px; }
+</style>
+</head>
+<body>
+<div class="post" id="post">
+  <div class="moldura"></div>
+
+  <p class="rotulo" style="margin:0">Encomendas de Natal abertas</p>
+  <div class="fio"><img src="../../logo/simbolo-ramo-creme.svg" alt=""></div>
+
+  <h1 class="titulo" style="margin:0;font-weight:inherit">
+    <span class="t1">Um Natal</span>
+    <span class="t2">feito à mão</span>
+  </h1>
+
+  <figure class="foto f2" style="margin:0"><img src="../../img/vela-acesa-cima.jpg" alt="Vela acesa vista de cima"><span>luz de Natal</span></figure>
+  <figure class="foto f1" style="margin:0"><img src="../../img/lembrancinhas-organza.jpg" alt="Mini velas em saquinhos de organza com tag kraft"><span>com muito carinho</span></figure>
+
+  <!-- brilhos -->
+  <div class="brilho" style="left:118px;top:300px;width:34px;height:34px;opacity:.9"><svg viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></svg></div>
+  <div class="brilho" style="left:160px;top:356px;width:16px;height:16px;opacity:.6"><svg viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></svg></div>
+  <div class="brilho" style="left:912px;top:206px;width:40px;height:40px;opacity:.9"><svg viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></svg></div>
+  <div class="brilho" style="left:880px;top:262px;width:18px;height:18px;opacity:.6"><svg viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></svg></div>
+  <div class="brilho" style="left:948px;top:900px;width:30px;height:30px;opacity:.8"><svg viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></svg></div>
+  <div class="brilho" style="left:94px;top:900px;width:22px;height:22px;opacity:.7"><svg viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C.9-2.2 2.2-.9 10 0 2.2.9.9 2.2 0 10-.9 2.2-2.2.9-10 0-2.2-.9-.9-2.2 0-10z"/></svg></div>
+
+  <p class="texto" style="margin:0">Velas aromáticas, kits e lembrancinhas<br>para presentear quem você ama.</p>
+  <div class="cta">Encomende pelo direct</div>
+  <img class="logo" src="../../logo/logo-creme.svg" alt="babiessencia">
+</div>
+</body>
+</html>
