@@ -10,7 +10,7 @@ Manual de marca da @babiessencia (velas artesanais), montado a partir do perfil 
 | `logo/png/*.png` | As mesmas versões em PNG com fundo transparente, para o Canva. |
 | `logo/png/foto-de-perfil-1080.png` | Foto de perfil pronta, 1080 × 1080. |
 | `img/` | Fotos dos posts usadas no manual, recortadas sem a interface do Instagram. |
-| `posts/natal/` | Post de Natal 1080 × 1350: `post-natal.png` pronto para postar, `post-natal.html` editável e `legenda.txt`. |
+| `posts/natal/` | Natal: `post-natal.png` (feed, 1080 × 1350), `story-natal.mp4` (Stories animado, 1080 × 1920, 10 s), os HTML editáveis e `legenda.txt`. |
 
 ## Sobre o logo
 
@@ -48,3 +48,12 @@ node ferramentas/exportar_post.mjs posts/natal/post-natal.html
 ```
 
 Precisa de Node 18+ e Playwright. As fontes vêm do Google Fonts; sem internet, passe `--fontes` apontando para a pasta `node_modules/@fontsource` com cormorant-garamond, montserrat e pinyon-script.
+
+Para o Story animado (HTML com `window.render(t)`, como a vinheta do Chef):
+
+```bash
+node ferramentas/exportar_story.mjs posts/natal/story-natal.html                     # gera o MP4
+node ferramentas/exportar_story.mjs posts/natal/story-natal.html --quadros 2,5,9.9   # só fotos desses instantes
+```
+
+Abra `story-natal.html` no navegador para ver a animação em loop. Os tempos de cada entrada ficam na função `render(t)`.
